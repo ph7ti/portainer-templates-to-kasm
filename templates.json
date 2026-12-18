@@ -7753,6 +7753,31 @@
       "id": 203
     },
     {
+      "id": 204,
+      "type": 1,
+      "title": "evcc",
+      "name": "evcc",
+      "description": "Energy manager for the home that charges your electric car from spare solar or when power's cheapest, and looks after home batteries, heat pumps and smart plugs too. Works with hundreds of chargers, inverters, meters and cars. Source: https://github.com/evcc-io/evcc",
+      "categories": [
+        "Home Automation"
+      ],
+      "platform": "linux",
+      "logo": "https://raw.githubusercontent.com/evcc-io/evcc/master/assets/public/meta/android-chrome-512x512.png",
+      "image": "evcc/evcc:latest",
+      "restart_policy": "unless-stopped",
+      "ports": [
+        "7070:7070/tcp",
+        "8887:8887/tcp"
+      ],
+      "volumes": [
+        {
+          "container": "/root/.evcc"
+        }
+      ],
+      "note": "Open <code>http://&lt;your-host&gt;:7070</code> and whoever gets there first sets the admin password. The setup then walks you through your time zone, solar, battery, meter and charger, and restarts itself at the end. If you just want a look around first, pick the demo devices. Without the password, anyone who can reach it can still see your energy use and change the charging mode, so keep it on your own network. Port 8887 is for chargers that connect over OCPP, and they need to be pointed at <code>ws://&lt;your-host&gt;:8887/</code>. Devices in your network aren't suggested from inside a container, so type in their addresses. SMA Home Manager, KEBA and EEBus devices can't reach it this way either, so for those set Network to <code>host</code> before you deploy. Most of the chargers, including OCPP ones, need a paid sponsor token (there's a free trial), and the setup tells you which when you pick one. Your settings and charging history are all in the <code>/root/.evcc</code> volume. Docs: <a href=\"https://docs.evcc.io/en/\" target=\"_blank\">docs.evcc.io</a>",
+      "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
+    },
+    {
       "categories": [
         "Productivity",
         "Drawing"
@@ -7768,10 +7793,10 @@
       "title": "Excalidraw",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 204
+      "id": 205
     },
     {
-      "id": 205,
+      "id": 206,
       "type": 3,
       "title": "ezBookkeeping",
       "name": "ezbookkeeping",
@@ -7838,10 +7863,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 206
+      "id": 207
     },
     {
-      "id": 207,
+      "id": 208,
       "type": 1,
       "title": "Fail2ban",
       "name": "Fail2ban",
@@ -7966,7 +7991,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 208,
+      "id": 209,
       "type": 1,
       "title": "Faster-whisper",
       "name": "Faster-whisper",
@@ -8040,7 +8065,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 209,
+      "id": 210,
       "type": 3,
       "title": "FDO",
       "description": "FDO",
@@ -8077,10 +8102,10 @@
       "title": "Feedcord",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 210
+      "id": 211
     },
     {
-      "id": 211,
+      "id": 212,
       "type": 1,
       "title": "Feishin",
       "name": "feishin",
@@ -8140,7 +8165,7 @@
       "title": "Fenrus",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 212
+      "id": 213
     },
     {
       "categories": [
@@ -8157,10 +8182,10 @@
       "title": "Ferdi Server",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 213
+      "id": 214
     },
     {
-      "id": 214,
+      "id": 215,
       "type": 1,
       "title": "Ferdium (container)",
       "name": "Ferdium",
@@ -8221,10 +8246,10 @@
       "title": "Ferdium (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 215
+      "id": 216
     },
     {
-      "id": 216,
+      "id": 217,
       "type": 1,
       "title": "Ferret",
       "name": "ferret",
@@ -8270,10 +8295,10 @@
       "title": "Fetchcord",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 217
+      "id": 218
     },
     {
-      "id": 218,
+      "id": 219,
       "type": 1,
       "title": "Ffmpeg",
       "name": "Ffmpeg",
@@ -8318,7 +8343,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 219,
+      "id": 220,
       "type": 1,
       "title": "File browser (container)",
       "description": "A web file manager",
@@ -8370,7 +8395,7 @@
       ],
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 220
+      "id": 221
     },
     {
       "categories": [
@@ -8404,7 +8429,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 221
+      "id": 222
     },
     {
       "categories": [
@@ -8450,7 +8475,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 222
+      "id": 223
     },
     {
       "categories": [
@@ -8467,7 +8492,7 @@
       "title": "Filegator",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 223
+      "id": 224
     },
     {
       "categories": [
@@ -8484,7 +8509,7 @@
       "title": "Filepizza",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 224
+      "id": 225
     },
     {
       "type": 3,
@@ -8503,7 +8528,7 @@
         "stackfile": "stacks/filerun/docker-compose.yml"
       },
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 225
+      "id": 226
     },
     {
       "categories": [
@@ -8520,10 +8545,10 @@
       "title": "Filestash",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 226
+      "id": 227
     },
     {
-      "id": 227,
+      "id": 228,
       "type": 1,
       "title": "Filezilla",
       "name": "Filezilla",
@@ -8569,7 +8594,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 228,
+      "id": 229,
       "type": 3,
       "title": "Firefly III",
       "name": "firefly-iii",
@@ -8621,7 +8646,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 229,
+      "id": 230,
       "type": 1,
       "title": "Firefox (container)",
       "name": "Firefox",
@@ -8687,7 +8712,7 @@
       "title": "Firefox (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 230
+      "id": 231
     },
     {
       "categories": [
@@ -8704,7 +8729,7 @@
       "title": "Fireshare",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 231
+      "id": 232
     },
     {
       "type": 3,
@@ -8765,10 +8790,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 232
+      "id": 233
     },
     {
-      "id": 233,
+      "id": 234,
       "type": 3,
       "title": "Flagsmith",
       "name": "flagsmith",
@@ -8855,7 +8880,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/pawelmalak/flame\" target=\"_blank\">https://github.com/pawelmalak/flame</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/pawelmalak/flame#with-docker-recommended\" target=\"_blank\">https://github.com/pawelmalak/flame#with-docker-recommended</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 234
+      "id": 235
     },
     {
       "categories": [
@@ -8880,7 +8905,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 235
+      "id": 236
     },
     {
       "categories": [
@@ -8922,10 +8947,10 @@
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Docker Documentation: </b><a href=\"https://github.com/FlareSolverr/FlareSolverr#installation\" target=\"_blank\">https://github.com/FlareSolverr/FlareSolverr#installation</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 236
+      "id": 237
     },
     {
-      "id": 237,
+      "id": 238,
       "type": 3,
       "title": "flatnotes",
       "name": "flatnotes",
@@ -8967,7 +8992,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 238,
+      "id": 239,
       "type": 1,
       "title": "Flexget",
       "name": "Flexget",
@@ -9040,7 +9065,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 239,
+      "id": 240,
       "type": 1,
       "title": "Floating License Server",
       "description": "License Server for Softing edgeConnector products",
@@ -9076,7 +9101,7 @@
       "title": "Flood",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 240
+      "id": 241
     },
     {
       "type": 3,
@@ -9119,7 +9144,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 241
+      "id": 242
     },
     {
       "categories": [
@@ -9137,7 +9162,7 @@
       "title": "Flowiseai",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 242
+      "id": 243
     },
     {
       "categories": [
@@ -9172,10 +9197,10 @@
           "container": "/root/Downloads"
         }
       ],
-      "id": 243
+      "id": 244
     },
     {
-      "id": 244,
+      "id": 245,
       "type": 1,
       "title": "Flycast",
       "name": "Flycast",
@@ -9221,7 +9246,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 245,
+      "id": 246,
       "type": 1,
       "title": "Foldingathome",
       "name": "Foldingathome",
@@ -9318,7 +9343,7 @@
           "container": "/data"
         }
       ],
-      "id": 246
+      "id": 247
     },
     {
       "type": 3,
@@ -9343,7 +9368,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 247
+      "id": 248
     },
     {
       "type": 3,
@@ -9388,7 +9413,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 248
+      "id": 249
     },
     {
       "categories": [
@@ -9436,7 +9461,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://foundryvtt.com/\" target=\"_blank\">https://foundryvtt.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/felddy/foundryvtt\" target=\"_blank\">https://hub.docker.com/r/felddy/foundryvtt</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 249
+      "id": 250
     },
     {
       "categories": [
@@ -9458,10 +9483,10 @@
       "title": "Freeboard",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 250
+      "id": 251
     },
     {
-      "id": 251,
+      "id": 252,
       "type": 1,
       "title": "Freecad",
       "name": "Freecad",
@@ -9521,10 +9546,10 @@
       "title": "Freescout",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 252
+      "id": 253
     },
     {
-      "id": 253,
+      "id": 254,
       "type": 1,
       "title": "Freshrss",
       "name": "Freshrss",
@@ -9584,7 +9609,7 @@
       "title": "Frigate NVR",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 254
+      "id": 255
     },
     {
       "categories": [
@@ -9602,7 +9627,7 @@
       "title": "Funkwhale",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 255
+      "id": 256
     },
     {
       "categories": [
@@ -9618,10 +9643,10 @@
       "title": "Fusion",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 256
+      "id": 257
     },
     {
-      "id": 257,
+      "id": 258,
       "type": 1,
       "title": "Fuuz Device Gateway",
       "description": "A secure gateway that connects on-premise devices, PLCs, and data sources to the Fuuz Cloud for seamless, real-time integration.",
@@ -9714,7 +9739,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 258,
+      "id": 259,
       "type": 2,
       "title": "Fuuz In-House Trial",
       "description": "Deploy the Fuuz AI-driven Industrial Intelligence Platform. Unify manufacturing operations across MES, WMS, CMMS, and Quality with built-in DataOps integration, rapid application development, and an event-native architecture \u2014 or build your own custom manufacturing applications.",
@@ -9979,7 +10004,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 259
+      "id": 260
     },
     {
       "type": 3,
@@ -10006,7 +10031,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 260
+      "id": 261
     },
     {
       "categories": [
@@ -10024,7 +10049,7 @@
       "title": "Gathio",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 261
+      "id": 262
     },
     {
       "categories": [
@@ -10049,7 +10074,7 @@
           "container": "/config"
         }
       ],
-      "id": 262
+      "id": 263
     },
     {
       "categories": [
@@ -10092,10 +10117,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 263
+      "id": 264
     },
     {
-      "id": 264,
+      "id": 265,
       "type": 1,
       "title": "Ghost (container)",
       "description": "Free and open-source blogging platform",
@@ -10131,7 +10156,7 @@
       "title": "Ghost (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 265
+      "id": 266
     },
     {
       "categories": [
@@ -10152,10 +10177,10 @@
       "title": "Ghostfolio",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 266
+      "id": 267
     },
     {
-      "id": 267,
+      "id": 268,
       "type": 1,
       "title": "Gimp",
       "name": "Gimp",
@@ -10245,7 +10270,7 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 268
+      "id": 269
     },
     {
       "type": 3,
@@ -10301,10 +10326,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 269
+      "id": 270
     },
     {
-      "id": 270,
+      "id": 271,
       "type": 1,
       "title": "Github-desktop",
       "name": "Github-desktop",
@@ -10350,7 +10375,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 271,
+      "id": 272,
       "type": 1,
       "title": "GitLab CE",
       "description": "Open-source end-to-end software development platform",
@@ -10408,10 +10433,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 272
+      "id": 273
     },
     {
-      "id": 273,
+      "id": 274,
       "type": 1,
       "title": "Gitqlient",
       "name": "Gitqlient",
@@ -10479,7 +10504,7 @@
           "container": "/app/config"
         }
       ],
-      "id": 274
+      "id": 275
     },
     {
       "categories": [
@@ -10496,7 +10521,7 @@
       "title": "Glances",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 275
+      "id": 276
     },
     {
       "type": 3,
@@ -10526,7 +10551,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 276
+      "id": 277
     },
     {
       "categories": [
@@ -10545,7 +10570,7 @@
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://hub.docker.com/r/serjs/go-socks5-proxy\" target=\"_blank\">https://hub.docker.com/r/serjs/go-socks5-proxy</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/serjs/go-socks5-proxy\" target=\"_blank\">https://hub.docker.com/r/serjs/go-socks5-proxy</a><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=IWj1-j2QWvo target=\"_blank\">Novaspirit Tech - Route Docker Traffic Through VPN Container</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 277
+      "id": 278
     },
     {
       "categories": [
@@ -10561,7 +10586,7 @@
       "title": "GoCostWeb",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 278
+      "id": 279
     },
     {
       "categories": [
@@ -10578,7 +10603,7 @@
       "title": "Gokapi",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 279
+      "id": 280
     },
     {
       "categories": [
@@ -10597,7 +10622,7 @@
       "restart_policy": "unless-stopped",
       "title": "Gotenberg",
       "type": 1,
-      "id": 280
+      "id": 281
     },
     {
       "categories": [
@@ -10640,7 +10665,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 281
+      "id": 282
     },
     {
       "categories": [
@@ -10686,7 +10711,7 @@
           "container": "/gotosocial/storage"
         }
       ],
-      "id": 282
+      "id": 283
     },
     {
       "categories": [
@@ -10705,10 +10730,10 @@
       "title": "Grafana",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 283
+      "id": 284
     },
     {
-      "id": 284,
+      "id": 285,
       "type": 3,
       "title": "Grafana Dashboard",
       "description": "Multi-platform open-source interactive visualization web application",
@@ -10766,10 +10791,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 285
+      "id": 286
     },
     {
-      "id": 286,
+      "id": 287,
       "type": 1,
       "title": "Grav",
       "name": "Grav",
@@ -10814,7 +10839,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 287,
+      "id": 288,
       "type": 3,
       "title": "Grist",
       "name": "grist",
@@ -10846,7 +10871,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 288,
+      "id": 289,
       "type": 1,
       "title": "Grocy (container)",
       "name": "Grocy",
@@ -10905,7 +10930,7 @@
       "title": "Grocy (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 289
+      "id": 290
     },
     {
       "categories": [
@@ -10930,10 +10955,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 290
+      "id": 291
     },
     {
-      "id": 291,
+      "id": 292,
       "type": 1,
       "title": "Gzdoom",
       "name": "Gzdoom",
@@ -10979,7 +11004,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 292,
+      "id": 293,
       "type": 1,
       "title": "Habridge",
       "name": "Habridge",
@@ -11031,7 +11056,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 293,
+      "id": 294,
       "type": 3,
       "title": "Halo",
       "name": "halo",
@@ -11069,7 +11094,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 294,
+      "id": 295,
       "type": 1,
       "title": "Handbrake",
       "name": "Handbrake",
@@ -11128,7 +11153,7 @@
       "title": "Hasty-Paste",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 295
+      "id": 296
     },
     {
       "type": 3,
@@ -11150,7 +11175,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 296
+      "id": 297
     },
     {
       "categories": [
@@ -11167,7 +11192,7 @@
       "title": "Hauk",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 297
+      "id": 298
     },
     {
       "categories": [
@@ -11211,10 +11236,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 298
+      "id": 299
     },
     {
-      "id": 299,
+      "id": 300,
       "type": 1,
       "title": "Healthchecks",
       "name": "Healthchecks",
@@ -11374,7 +11399,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 300,
+      "id": 301,
       "type": 1,
       "title": "Hedgedoc",
       "name": "Hedgedoc",
@@ -11485,7 +11510,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 301,
+      "id": 302,
       "type": 1,
       "title": "Heimdall",
       "name": "Heimdall",
@@ -11537,7 +11562,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 302,
+      "id": 303,
       "type": 1,
       "title": "Helium",
       "name": "Helium",
@@ -11621,10 +11646,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 303
+      "id": 304
     },
     {
-      "id": 304,
+      "id": 305,
       "type": 1,
       "title": "Hishtory-server",
       "name": "Hishtory-server",
@@ -11716,7 +11741,7 @@
           "bind": "/var/lib/hivekeep"
         }
       ],
-      "id": 305
+      "id": 306
     },
     {
       "categories": [
@@ -11733,7 +11758,7 @@
       "title": "Hoarder",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 306
+      "id": 307
     },
     {
       "categories": [
@@ -11780,7 +11805,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 307
+      "id": 308
     },
     {
       "categories": [
@@ -11797,7 +11822,7 @@
       "title": "Homarr (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 308
+      "id": 309
     },
     {
       "categories": [
@@ -11840,10 +11865,10 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 309
+      "id": 310
     },
     {
-      "id": 310,
+      "id": 311,
       "type": 1,
       "title": "Homeassistant",
       "name": "Homeassistant",
@@ -11916,7 +11941,7 @@
           "container": "/data"
         }
       ],
-      "id": 311
+      "id": 312
     },
     {
       "categories": [
@@ -11967,7 +11992,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 312
+      "id": 313
     },
     {
       "categories": [
@@ -11984,7 +12009,7 @@
       "title": "Homebridge (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 313
+      "id": 314
     },
     {
       "categories": [
@@ -12035,7 +12060,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 314
+      "id": 315
     },
     {
       "categories": [
@@ -12052,7 +12077,7 @@
       "title": "Homechart",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 315
+      "id": 316
     },
     {
       "type": 3,
@@ -12091,7 +12116,7 @@
       ],
       "note": "Set the <b>admin password</b> before you deploy: this stack publishes the UI on your LAN, and until an admin exists whoever opens the page first would choose it. Homedex stores only its Argon2id hash on first start and ignores the field afterwards; a password shorter than 12 characters stops the container with an error in its log. Then open <code>http://&lt;host&gt;:7377</code>, sign in and add your first source: the stack's read-only Docker socket proxy is prefilled as <code>tcp://docker-socket-proxy:2375</code>. Homedex only reads; the proxy rejects every Docker API write. Docs: <a href=\"https://github.com/HarshShah0203/homedex#quickstart\" target=\"_blank\">github.com/HarshShah0203/homedex</a>",
       "maintainer": "https://github.com/HarshShah0203/homedex/",
-      "id": 316
+      "id": 317
     },
     {
       "categories": [
@@ -12132,7 +12157,7 @@
           "container": "/data"
         }
       ],
-      "id": 317
+      "id": 318
     },
     {
       "type": 1,
@@ -12199,7 +12224,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 318
+      "id": 319
     },
     {
       "categories": [
@@ -12216,7 +12241,7 @@
       "title": "Homepage (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 319
+      "id": 320
     },
     {
       "categories": [
@@ -12246,10 +12271,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 320
+      "id": 321
     },
     {
-      "id": 321,
+      "id": 322,
       "type": 1,
       "title": "Htpcmanager",
       "name": "Htpcmanager",
@@ -12294,7 +12319,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 322,
+      "id": 323,
       "type": 1,
       "title": "Httpd",
       "description": "Open-source HTTP server",
@@ -12336,7 +12361,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 323
+      "id": 324
     },
     {
       "description": "NZBHydra is a meta search for NZB indexers and the \"spiritual successor\" to NZBmegasearcH. It provides easy access to a number of raw and newznab based indexers.",
@@ -12382,7 +12407,7 @@
         "Other",
         "Tools"
       ],
-      "id": 324
+      "id": 325
     },
     {
       "categories": [
@@ -12398,7 +12423,7 @@
       "title": "I hate money",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 325
+      "id": 326
     },
     {
       "categories": [
@@ -12416,7 +12441,7 @@
       "title": "Immich",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 326
+      "id": 327
     },
     {
       "type": 3,
@@ -12492,10 +12517,10 @@
         "url": "https://github.com/shmolf/portainer-templates"
       },
       "maintainer": "https://github.com/shmolf/portainer-templates/",
-      "id": 327
+      "id": 328
     },
     {
-      "id": 328,
+      "id": 329,
       "type": 3,
       "title": "Inductive Automation - Ignition Gateway",
       "description": "Ignition Gateway is the primary software service that drives everything in Ignition - Single Server Deployment",
@@ -12591,7 +12616,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 329
+      "id": 330
     },
     {
       "type": 3,
@@ -12829,7 +12854,7 @@
       },
       "restart_policy": "unless-stopped",
       "maintainer": "https://github.com/shmolf/portainer-templates/",
-      "id": 330
+      "id": 331
     },
     {
       "categories": [
@@ -12846,7 +12871,7 @@
       "title": "Influxdb",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 331
+      "id": 332
     },
     {
       "categories": [
@@ -12864,7 +12889,7 @@
       "title": "Influxdb & Telegraf",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 332
+      "id": 333
     },
     {
       "categories": [
@@ -12895,10 +12920,10 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 333
+      "id": 334
     },
     {
-      "id": 334,
+      "id": 335,
       "type": 3,
       "title": "InfluxDB for Edge",
       "description": "InfluxDB Time Series Data Platformm - Single Server deployment",
@@ -12933,7 +12958,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 335,
+      "id": 336,
       "type": 1,
       "title": "Inkscape",
       "name": "Inkscape",
@@ -12979,7 +13004,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 336,
+      "id": 337,
       "type": 1,
       "title": "Intellij-idea",
       "name": "Intellij-idea",
@@ -13039,7 +13064,7 @@
       "title": "Invidious",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 337
+      "id": 338
     },
     {
       "categories": [
@@ -13087,7 +13112,7 @@
       "title": "Invoice Ninja (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 338
+      "id": 339
     },
     {
       "categories": [
@@ -13136,7 +13161,7 @@
       "title": "Invoice Ninja (swarm)",
       "type": 2,
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 339
+      "id": 340
     },
     {
       "categories": [
@@ -13173,7 +13198,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/buanet/ioBroker.docker\" target=\"_blank\">https://github.com/buanet/ioBroker.docker</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/buanet/ioBroker.docker\" target=\"_blank\">https://github.com/buanet/ioBroker.docker</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 340
+      "id": 341
     },
     {
       "categories": [
@@ -13189,10 +13214,10 @@
       "title": "iperf",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 341
+      "id": 342
     },
     {
-      "id": 342,
+      "id": 343,
       "type": 2,
       "title": "IronFunctions",
       "description": "Open-source serverless computing platform",
@@ -13228,7 +13253,7 @@
       ],
       "privileged": true,
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 343
+      "id": 344
     },
     {
       "type": 1,
@@ -13256,7 +13281,7 @@
       ],
       "privileged": true,
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 344
+      "id": 345
     },
     {
       "categories": [
@@ -13275,10 +13300,10 @@
       "restart_policy": "unless-stopped",
       "title": "IT-Tools",
       "type": 1,
-      "id": 345
+      "id": 346
     },
     {
-      "id": 346,
+      "id": 347,
       "type": 1,
       "title": "Jackett",
       "name": "Jackett",
@@ -13383,10 +13408,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://my.jdownloader.org/\" target=\"_blank\">https://my.jdownloader.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/jaymoulin/docker-jdownloader\" target=\"_blank\">https://github.com/jaymoulin/docker-jdownloader</a><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=30MYRgCObu8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=4 target=\"_blank\">Novaspirit Tech - Installing JDownloader and File Browser On The Pi Docker Server</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 347
+      "id": 348
     },
     {
-      "id": 348,
+      "id": 349,
       "type": 1,
       "title": "Jellyfin (container)",
       "name": "Jellyfin",
@@ -13471,7 +13496,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 349
+      "id": 350
     },
     {
       "categories": [
@@ -13509,10 +13534,10 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 350
+      "id": 351
     },
     {
-      "id": 351,
+      "id": 352,
       "type": 3,
       "title": "Jellymeme",
       "name": "jellymeme",
@@ -13562,7 +13587,7 @@
       "title": "Jellyseer",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 352
+      "id": 353
     },
     {
       "categories": [
@@ -13599,10 +13624,10 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 353
+      "id": 354
     },
     {
-      "id": 354,
+      "id": 355,
       "type": 3,
       "title": "Jellystat",
       "name": "jellystat",
@@ -13664,7 +13689,7 @@
         }
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 355
+      "id": 356
     },
     {
       "type": 3,
@@ -13681,10 +13706,10 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jenkins.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 356
+      "id": 357
     },
     {
-      "id": 357,
+      "id": 358,
       "type": 1,
       "title": "Joomla",
       "description": "Another free and open-source CMS",
@@ -13715,7 +13740,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 358,
+      "id": 359,
       "type": 1,
       "title": "Joplin",
       "name": "Joplin",
@@ -13761,7 +13786,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 359,
+      "id": 360,
       "type": 1,
       "title": "jotty\u00b7page",
       "name": "jotty",
@@ -13801,10 +13826,10 @@
       "title": "Jump",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 360
+      "id": 361
     },
     {
-      "id": 361,
+      "id": 362,
       "type": 1,
       "title": "JupyterLab",
       "name": "jupyterlab",
@@ -13829,7 +13854,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 362,
+      "id": 363,
       "type": 1,
       "title": "Kali-linux",
       "name": "Kali-linux",
@@ -13876,7 +13901,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 363,
+      "id": 364,
       "type": 1,
       "title": "Kanboard",
       "name": "kanboard",
@@ -13904,7 +13929,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 364,
+      "id": 365,
       "type": 3,
       "title": "Kaneo",
       "name": "kaneo",
@@ -13960,7 +13985,7 @@
       "title": "Kapowarr",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 365
+      "id": 366
     },
     {
       "type": 3,
@@ -14004,10 +14029,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 366
+      "id": 367
     },
     {
-      "id": 367,
+      "id": 368,
       "type": 1,
       "title": "Kasm",
       "name": "Kasm",
@@ -14093,10 +14118,10 @@
       "title": "Kasm Workspaces",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 368
+      "id": 369
     },
     {
-      "id": 369,
+      "id": 370,
       "type": 1,
       "title": "Kavita",
       "name": "Kavita",
@@ -14145,7 +14170,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 370,
+      "id": 371,
       "type": 1,
       "title": "Kdenlive",
       "name": "Kdenlive",
@@ -14191,7 +14216,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 371,
+      "id": 372,
       "type": 1,
       "title": "Keepassxc",
       "name": "Keepassxc",
@@ -14237,7 +14262,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 372,
+      "id": 373,
       "type": 3,
       "title": "Kener",
       "name": "kener",
@@ -14288,7 +14313,7 @@
       "title": "Kestra",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 373
+      "id": 374
     },
     {
       "type": 3,
@@ -14322,10 +14347,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 374
+      "id": 375
     },
     {
-      "id": 375,
+      "id": 376,
       "type": 1,
       "title": "Kicad",
       "name": "Kicad",
@@ -14394,10 +14419,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 376
+      "id": 377
     },
     {
-      "id": 377,
+      "id": 378,
       "type": 1,
       "title": "Kimai",
       "name": "Kimai",
@@ -14468,7 +14493,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 378,
+      "id": 379,
       "type": 3,
       "title": "KitchenOwl",
       "name": "kitchenowl",
@@ -14514,7 +14539,7 @@
       "title": "Kiwix",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 379
+      "id": 380
     },
     {
       "type": 3,
@@ -14554,7 +14579,7 @@
         "stackfile": "stacks/klaxon/docker-compose.yml"
       },
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 380
+      "id": 381
     },
     {
       "categories": [
@@ -14582,7 +14607,7 @@
       "title": "Klipper[Testing], Mainsail, Moonraker",
       "type": 3,
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 381
+      "id": 382
     },
     {
       "categories": [
@@ -14619,7 +14644,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 382
+      "id": 383
     },
     {
       "categories": [
@@ -14652,10 +14677,10 @@
       "title": "Koillection",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 383
+      "id": 384
     },
     {
-      "id": 384,
+      "id": 385,
       "type": 1,
       "title": "Kometa",
       "name": "Kometa",
@@ -14762,7 +14787,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/gotson/komga\" target=\"_blank\">https://github.com/gotson/komga</a><br><b>Official Docker Documentation: </b><a href=\"https://komga.org/\" target=\"_blank\">https://komga.org/</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 385
+      "id": 386
     },
     {
       "type": 3,
@@ -14810,10 +14835,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 386
+      "id": 387
     },
     {
-      "id": 387,
+      "id": 388,
       "type": 1,
       "title": "Krita",
       "name": "Krita",
@@ -14859,7 +14884,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 388,
+      "id": 389,
       "type": 3,
       "title": "Kumbara",
       "name": "kumbara",
@@ -14895,7 +14920,7 @@
       "maintainer": "https://github.com/armanckeser/selfhost-apps/"
     },
     {
-      "id": 389,
+      "id": 390,
       "type": 3,
       "title": "Langflow",
       "name": "langflow",
@@ -14981,10 +15006,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 390
+      "id": 391
     },
     {
-      "id": 391,
+      "id": 392,
       "type": 1,
       "title": "Lazylibrarian",
       "name": "Lazylibrarian",
@@ -15056,10 +15081,10 @@
       "title": "Lazytainer",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 392
+      "id": 393
     },
     {
-      "id": 393,
+      "id": 394,
       "type": 1,
       "title": "Ldap-auth",
       "name": "Ldap-auth",
@@ -15138,7 +15163,7 @@
       "title": "Leantime",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 394
+      "id": 395
     },
     {
       "categories": [
@@ -15218,7 +15243,7 @@
         }
       ],
       "maintainer": "https://github.com/SelfhostedPro/selfhosted_templates/",
-      "id": 395
+      "id": 396
     },
     {
       "categories": [
@@ -15299,7 +15324,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 396
+      "id": 397
     },
     {
       "type": 3,
@@ -15331,10 +15356,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 397
+      "id": 398
     },
     {
-      "id": 398,
+      "id": 399,
       "type": 3,
       "title": "LibreChat",
       "name": "librechat",
@@ -15406,7 +15431,7 @@
       ],
       "note": "Open <code>http://&lt;your-host&gt;:3006</code>. On the first start the app creates the admin account <code>admin@libredb.org</code>, generates its password and its signing secret, and prints the password to the container log, so read the log before signing in. Both are kept in <code>/app/data</code> and reused on later starts, which is why setting <code>ADMIN_PASSWORD</code> on its own afterwards does not change the stored one: to replace it, set <code>ADMIN_PASSWORD</code> to the new value and <code>ADMIN_PASSWORD_RESET=true</code> together for one start, then remove the flag. Saved connections, query history and the app's SQLite file all live under <code>/app/data</code>, which the volume covers. The databases you connect to are not part of this template, which runs LibreDB Studio alone. MIT licensed, no paid tier. Docs: <a href=\"https://libredb.org\">libredb.org</a>",
       "maintainer": "https://github.com/libredb/libredb-studio/",
-      "id": 399
+      "id": 400
     },
     {
       "categories": [
@@ -15432,10 +15457,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://libreddit.silkky.cloud/\" target=\"_blank\">https://libreddit.silkky.cloud/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/spikecodes/libreddit#2-docker\" target=\"_blank\">https://github.com/spikecodes/libreddit#2-docker</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 400
+      "id": 401
     },
     {
-      "id": 401,
+      "id": 402,
       "type": 1,
       "title": "Libreoffice",
       "name": "Libreoffice",
@@ -15537,10 +15562,10 @@
       "categories": [
         "Music"
       ],
-      "id": 402
+      "id": 403
     },
     {
-      "id": 403,
+      "id": 404,
       "type": 1,
       "title": "Librespeed",
       "name": "Librespeed",
@@ -15639,7 +15664,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 404,
+      "id": 405,
       "type": 3,
       "title": "LibreTranslate",
       "name": "libretranslate",
@@ -15672,7 +15697,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 405,
+      "id": 406,
       "type": 1,
       "title": "Librewolf",
       "name": "Librewolf",
@@ -15724,7 +15749,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 406,
+      "id": 407,
       "type": 1,
       "title": "Lidarr",
       "name": "Lidarr",
@@ -15792,7 +15817,7 @@
       "title": "Lidify",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 407
+      "id": 408
     },
     {
       "categories": [
@@ -15809,10 +15834,10 @@
       "title": "Lidify-full",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 408
+      "id": 409
     },
     {
-      "id": 409,
+      "id": 410,
       "type": 1,
       "title": "Limnoria",
       "name": "Limnoria",
@@ -15857,7 +15882,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 410,
+      "id": 411,
       "type": 3,
       "title": "LinkAce",
       "name": "linkace",
@@ -15931,7 +15956,7 @@
           "container": "/etc/linkding/data"
         }
       ],
-      "id": 411
+      "id": 412
     },
     {
       "categories": [
@@ -15948,7 +15973,7 @@
       "title": "Linkstack",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 412
+      "id": 413
     },
     {
       "type": 3,
@@ -15983,7 +16008,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 413
+      "id": 414
     },
     {
       "categories": [
@@ -16012,7 +16037,7 @@
       },
       "title": "Listmonk",
       "type": 3,
-      "id": 414
+      "id": 415
     },
     {
       "type": 3,
@@ -16041,10 +16066,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 415
+      "id": 416
     },
     {
-      "id": 416,
+      "id": 417,
       "type": 3,
       "title": "Litmus Edge",
       "description": "Litmus Edge is an edge data platform that enables industrial AI at scale. It connects, processes, and analyzes real-time OT data at the edge to power smart manufacturing.",
@@ -16060,7 +16085,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 417,
+      "id": 418,
       "type": 3,
       "title": "Litmus Edge Digital Factory Demo",
       "description": "Demo System for Litmus Edge. Litmus Edge is an edge data platform that enables industrial AI at scale. It connects, processes, and analyzes real-time OT data at the edge to power smart manufacturing. Note: Requires 5GB Disk Space / 3GB RAM available on the Host for deployment to succeed.",
@@ -16093,10 +16118,10 @@
       "title": "Littlelink Server",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 418
+      "id": 419
     },
     {
-      "id": 419,
+      "id": 420,
       "type": 3,
       "title": "Livebook",
       "name": "livebook",
@@ -16157,7 +16182,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 420
+      "id": 421
     },
     {
       "type": 3,
@@ -16202,10 +16227,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 421
+      "id": 422
     },
     {
-      "id": 422,
+      "id": 423,
       "type": 3,
       "title": "LiveSwitch (stack)",
       "description": "A basic LiveSwitch compose with gateway, caching, database and media server",
@@ -16227,7 +16252,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 423,
+      "id": 424,
       "type": 2,
       "title": "LiveSwitch (swarm)",
       "description": "A basic LiveSwitch stack with gateway, caching, database and media server",
@@ -16290,10 +16315,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/nitnelave/lldap\" target=\"_blank\">https://github.com/nitnelave/lldap</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/nitnelave/lldap\" target=\"_blank\">https://github.com/nitnelave/lldap</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_lldap.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_lldap.sh | bash</h3><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 424
+      "id": 425
     },
     {
-      "id": 425,
+      "id": 426,
       "type": 1,
       "title": "Lm-studio",
       "name": "Lm-studio",
@@ -16355,7 +16380,7 @@
       "title": "Loggifly",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 426
+      "id": 427
     },
     {
       "type": 3,
@@ -16385,7 +16410,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 427
+      "id": 428
     },
     {
       "type": 1,
@@ -16424,7 +16449,7 @@
       ],
       "labels": [],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 428
+      "id": 429
     },
     {
       "type": 1,
@@ -16474,10 +16499,10 @@
       ],
       "labels": [],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 429
+      "id": 430
     },
     {
-      "id": 430,
+      "id": 431,
       "type": 1,
       "title": "Lollypop",
       "name": "Lollypop",
@@ -16523,7 +16548,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 431,
+      "id": 432,
       "type": 1,
       "title": "Luanti",
       "name": "Luanti",
@@ -16574,7 +16599,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 432,
+      "id": 433,
       "type": 1,
       "title": "LubeLogger",
       "name": "lubelogger",
@@ -16624,10 +16649,10 @@
       "title": "Lunalytics",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 433
+      "id": 434
     },
     {
-      "id": 434,
+      "id": 435,
       "type": 1,
       "title": "Lychee",
       "name": "Lychee",
@@ -16796,10 +16821,10 @@
       "restart_policy": "unless-stopped",
       "title": "LynxPrompt",
       "type": 3,
-      "id": 435
+      "id": 436
     },
     {
-      "id": 436,
+      "id": 437,
       "type": 3,
       "title": "MaestroHub",
       "description": "Industrial data orchestrator with a Unified Namespace, drag-and-drop pipelines, and 40+ protocol connectors. Built-in MCP server brings AI agents into your operational data stack.",
@@ -16836,10 +16861,10 @@
         }
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 437
+      "id": 438
     },
     {
-      "id": 438,
+      "id": 439,
       "type": 3,
       "title": "Mail Archiver",
       "name": "mail-archiver",
@@ -16901,7 +16926,7 @@
       "title": "Mailpile",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 439
+      "id": 440
     },
     {
       "type": 3,
@@ -16926,10 +16951,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 440
+      "id": 441
     },
     {
-      "id": 441,
+      "id": 442,
       "type": 1,
       "title": "Maintainerr",
       "name": "maintainerr",
@@ -16995,10 +17020,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/krateng/maloja\" target=\"_blank\">https://github.com/krateng/maloja</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/krateng/maloja/blob/master/README.md\" target=\"_blank\">https://github.com/krateng/maloja/blob/master/README.md</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_maloja.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_maloja.sh | bash</h3><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 442
+      "id": 443
     },
     {
-      "id": 443,
+      "id": 444,
       "type": 1,
       "title": "Mame",
       "name": "Mame",
@@ -17145,10 +17170,10 @@
         }
       ],
       "maintainer": "https://github.com/Abuarchiv/manawg/",
-      "id": 444
+      "id": 445
     },
     {
-      "id": 445,
+      "id": 446,
       "type": 3,
       "title": "Manubes Edge Node",
       "description": "High-performance cloud platform for industrial production management. Manubes is a no-code solution that is used to structure, monitor and control production data, systems and processes in the cloud.",
@@ -17181,7 +17206,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 446,
+      "id": 447,
       "type": 1,
       "title": "Manyfold",
       "name": "Manyfold",
@@ -17248,7 +17273,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 447,
+      "id": 448,
       "type": 1,
       "title": "MariaDB (container)",
       "description": "Performance beyond MySQL",
@@ -17311,7 +17336,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 448
+      "id": 449
     },
     {
       "type": 3,
@@ -17338,7 +17363,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 449
+      "id": 450
     },
     {
       "type": 3,
@@ -17387,10 +17412,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 450
+      "id": 451
     },
     {
-      "id": 451,
+      "id": 452,
       "type": 3,
       "title": "marimo",
       "name": "marimo",
@@ -17440,7 +17465,7 @@
       "title": "Markopolis",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 452
+      "id": 453
     },
     {
       "categories": [
@@ -17456,10 +17481,10 @@
       "title": "Marreta",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 453
+      "id": 454
     },
     {
-      "id": 454,
+      "id": 455,
       "type": 1,
       "title": "Mastodon (container)",
       "name": "Mastodon",
@@ -17748,10 +17773,10 @@
       "title": "Mastodon (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 455
+      "id": 456
     },
     {
-      "id": 456,
+      "id": 457,
       "type": 3,
       "title": "Mathesar",
       "name": "mathesar",
@@ -17800,7 +17825,7 @@
       "title": "Matomo",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 457
+      "id": 458
     },
     {
       "type": 3,
@@ -17825,10 +17850,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 458
+      "id": 459
     },
     {
-      "id": 459,
+      "id": 460,
       "type": 1,
       "title": "Mautic (container)",
       "description": "Open-source marketing automation platform",
@@ -17873,7 +17898,7 @@
       "title": "Mautic (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 460
+      "id": 461
     },
     {
       "type": 3,
@@ -17890,7 +17915,7 @@
         "stackfile": "stacks/mayan/docker-compose.yml"
       },
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 461
+      "id": 462
     },
     {
       "categories": [
@@ -17926,7 +17951,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 462
+      "id": 463
     },
     {
       "categories": [
@@ -18009,7 +18034,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 463
+      "id": 464
     },
     {
       "categories": [
@@ -18026,10 +18051,10 @@
       "title": "Medama",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 464
+      "id": 465
     },
     {
-      "id": 465,
+      "id": 466,
       "type": 1,
       "title": "Mediaelch",
       "name": "Mediaelch",
@@ -18075,7 +18100,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 466,
+      "id": 467,
       "type": 1,
       "title": "Medusa (container)",
       "name": "Medusa",
@@ -18142,7 +18167,7 @@
       "title": "Medusa (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 467
+      "id": 468
     },
     {
       "categories": [
@@ -18159,10 +18184,10 @@
       "title": "Meilisearch",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 468
+      "id": 469
     },
     {
-      "id": 469,
+      "id": 470,
       "type": 1,
       "title": "Melonds",
       "name": "Melonds",
@@ -18222,10 +18247,10 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/memos.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 470
+      "id": 471
     },
     {
-      "id": 471,
+      "id": 472,
       "type": 1,
       "title": "Mermaid Live Editor",
       "name": "mermaid-live-editor",
@@ -18259,7 +18284,7 @@
       "title": "Meshcentral",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 472
+      "id": 473
     },
     {
       "type": 3,
@@ -18283,7 +18308,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 473
+      "id": 474
     },
     {
       "categories": [
@@ -18320,10 +18345,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://hub.docker.com/r/alexta69/metube\" target=\"_blank\">https://hub.docker.com/r/alexta69/metube</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/alexta69/metube\" target=\"_blank\">https://github.com/alexta69/metube</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 474
+      "id": 475
     },
     {
-      "id": 475,
+      "id": 476,
       "type": 2,
       "title": "Microsoft OMS Agent",
       "description": "Microsoft Operations Management Suite Linux agent.",
@@ -18365,7 +18390,7 @@
       "title": "Midarr",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 476
+      "id": 477
     },
     {
       "categories": [
@@ -18399,7 +18424,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.minecraft.net/en-us\" target=\"_blank\">https://www.minecraft.net/en-us</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/itzg/docker-minecraft-server#using-docker-compose\" target=\"_blank\">https://github.com/itzg/docker-minecraft-server#using-docker-compose</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 477
+      "id": 478
     },
     {
       "type": 3,
@@ -18445,7 +18470,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 478
+      "id": 479
     },
     {
       "categories": [
@@ -18480,7 +18505,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 479
+      "id": 480
     },
     {
       "categories": [
@@ -18496,10 +18521,10 @@
       "title": "Miniflux",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 480
+      "id": 481
     },
     {
-      "id": 481,
+      "id": 482,
       "type": 1,
       "title": "Minio (container)",
       "description": "A distributed object storage server built for cloud applications and devops",
@@ -18560,10 +18585,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 482
+      "id": 483
     },
     {
-      "id": 483,
+      "id": 484,
       "type": 1,
       "title": "Minisatip",
       "name": "Minisatip",
@@ -18616,7 +18641,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 484,
+      "id": 485,
       "type": 1,
       "title": "Modmanager",
       "name": "Modmanager",
@@ -18661,7 +18686,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 485,
+      "id": 486,
       "type": 1,
       "title": "Modrinth",
       "name": "Modrinth",
@@ -18707,7 +18732,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 486,
+      "id": 487,
       "type": 1,
       "title": "Mongo",
       "description": "Open-source document-oriented database",
@@ -18742,7 +18767,7 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mongodb.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 487
+      "id": 488
     },
     {
       "categories": [
@@ -18759,7 +18784,7 @@
       "title": "Monica",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 488
+      "id": 489
     },
     {
       "categories": [
@@ -18776,7 +18801,7 @@
       "title": "Moodle",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 489
+      "id": 490
     },
     {
       "type": 1,
@@ -18848,10 +18873,10 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 490
+      "id": 491
     },
     {
-      "id": 491,
+      "id": 492,
       "type": 1,
       "title": "Msedge",
       "name": "Msedge",
@@ -18903,7 +18928,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 492,
+      "id": 493,
       "type": 1,
       "title": "Mstream",
       "name": "Mstream",
@@ -18953,7 +18978,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 493,
+      "id": 494,
       "type": 1,
       "title": "Mullvad-browser",
       "name": "Mullvad-browser",
@@ -19057,7 +19082,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 494
+      "id": 495
     },
     {
       "categories": [
@@ -19104,7 +19129,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 495
+      "id": 496
     },
     {
       "categories": [
@@ -19141,10 +19166,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 496
+      "id": 497
     },
     {
-      "id": 497,
+      "id": 498,
       "type": 3,
       "title": "MyIP",
       "name": "myip",
@@ -19218,10 +19243,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 498
+      "id": 499
     },
     {
-      "id": 499,
+      "id": 500,
       "type": 1,
       "title": "Mylar3",
       "name": "Mylar3",
@@ -19299,7 +19324,7 @@
         }
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 500
+      "id": 501
     },
     {
       "type": 3,
@@ -19338,7 +19363,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 501
+      "id": 502
     },
     {
       "type": 3,
@@ -19367,10 +19392,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 502
+      "id": 503
     },
     {
-      "id": 503,
+      "id": 504,
       "type": 1,
       "title": "Mysql-workbench",
       "name": "Mysql-workbench",
@@ -19473,7 +19498,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 504
+      "id": 505
     },
     {
       "categories": [
@@ -19490,7 +19515,7 @@
       "title": "N8n (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 505
+      "id": 506
     },
     {
       "type": 3,
@@ -19506,7 +19531,7 @@
         "stackfile": "nats/compose.yaml"
       },
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 506
+      "id": 507
     },
     {
       "categories": [
@@ -19540,7 +19565,7 @@
       "title": "Navidrome",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 507
+      "id": 508
     },
     {
       "categories": [
@@ -19557,7 +19582,7 @@
       "title": "Neko",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 508
+      "id": 509
     },
     {
       "categories": [
@@ -19574,7 +19599,7 @@
       "title": "NetAlertX",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 509
+      "id": 510
     },
     {
       "type": 1,
@@ -19640,7 +19665,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 510
+      "id": 511
     },
     {
       "categories": [
@@ -19657,10 +19682,10 @@
       "title": "Netboot.xyz (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 511
+      "id": 512
     },
     {
-      "id": 512,
+      "id": 513,
       "type": 1,
       "title": "Netbox",
       "name": "Netbox",
@@ -19897,10 +19922,10 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 513
+      "id": 514
     },
     {
-      "id": 514,
+      "id": 515,
       "type": 1,
       "title": "Nextcloud (container)",
       "name": "Nextcloud",
@@ -19996,7 +20021,7 @@
       "title": "Nextcloud (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 515
+      "id": 516
     },
     {
       "categories": [
@@ -20046,7 +20071,7 @@
       "title": "Nextcloud (swarm)",
       "type": 2,
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 516
+      "id": 517
     },
     {
       "type": 2,
@@ -20075,7 +20100,7 @@
         }
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 517
+      "id": 518
     },
     {
       "categories": [
@@ -20092,10 +20117,10 @@
       "title": "Nexterm",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 518
+      "id": 519
     },
     {
-      "id": 519,
+      "id": 520,
       "type": 1,
       "title": "Nginx",
       "description": "High performance web server",
@@ -20155,7 +20180,7 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 520
+      "id": 521
     },
     {
       "categories": [
@@ -20179,7 +20204,7 @@
       "title": "Nginx Proxy Manager (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 521
+      "id": 522
     },
     {
       "categories": [
@@ -20246,7 +20271,7 @@
       "type": 3,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nginxproxymanager.com/\" target=\"_blank\">https://nginxproxymanager.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://nginxproxymanager.com/setup/#running-the-app\" target=\"_blank\">https://nginxproxymanager.com/setup/#running-the-app</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/nginx_proxy_manager.md\" target=\"_blank\">nginx_proxy_manager.md</a></h3><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=yl2Laxbqvo8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=10 target=\"_blank\">Novaspirit Tech - Installing Nginx Proxy Manager on Docker</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 522
+      "id": 523
     },
     {
       "categories": [
@@ -20295,7 +20320,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nginxproxymanager.com/\" target=\"_blank\">https://nginxproxymanager.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://nginxproxymanager.com/setup/\" target=\"_blank\">https://nginxproxymanager.com/setup/</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/nginx_proxy_manager.md\" target=\"_blank\">nginx_proxy_manager.md</a></h3><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=yl2Laxbqvo8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=10 target=\"_blank\">Novaspirit Tech - Installing Nginx Proxy Manager on Docker</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 523
+      "id": 524
     },
     {
       "categories": [
@@ -20340,10 +20365,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nginxproxymanager.com/\" target=\"_blank\">https://nginxproxymanager.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://nginxproxymanager.com/setup/\" target=\"_blank\">https://nginxproxymanager.com/setup/</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/nginx_proxy_manager.md\" target=\"_blank\">nginx_proxy_manager.md</a></h3><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=yl2Laxbqvo8&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=10 target=\"_blank\">Novaspirit Tech - Installing Nginx Proxy Manager on Docker</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 524
+      "id": 525
     },
     {
-      "id": 525,
+      "id": 526,
       "type": 1,
       "title": "Ngircd",
       "name": "Ngircd",
@@ -20406,10 +20431,10 @@
       "type": 3,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://nitter.net/\" target=\"_blank\">https://nitter.net/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/zedeus/nitter\" target=\"_blank\">https://github.com/zedeus/nitter</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 526
+      "id": 527
     },
     {
-      "id": 527,
+      "id": 528,
       "type": 3,
       "title": "NocoBase",
       "name": "nocobase",
@@ -20462,10 +20487,10 @@
       "title": "NocoDB",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 528
+      "id": 529
     },
     {
-      "id": 529,
+      "id": 530,
       "type": 3,
       "title": "Node-Red",
       "description": "Low-code programming for event-driven applications",
@@ -20488,7 +20513,39 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 530,
+      "id": 531,
+      "type": 3,
+      "title": "NodeBB",
+      "name": "nodebb",
+      "description": "Forum software with a modern feel: categories, topics and replies that update live, chat, notifications, groups, Markdown with image uploads, and a plugin and theme library. Source: https://github.com/NodeBB/NodeBB",
+      "categories": [
+        "Social",
+        "Chat"
+      ],
+      "platform": "linux",
+      "logo": "https://raw.githubusercontent.com/NodeBB/NodeBB/master/public/logo.png",
+      "restart_policy": "unless-stopped",
+      "env": [
+        {
+          "name": "NODEBB_DB_PASSWORD",
+          "label": "Database password (required)",
+          "description": "Only used between NodeBB and its database, and the database keeps the first one, so don't change it later. Generate one with: openssl rand -hex 32"
+        },
+        {
+          "name": "NODEBB_PORT",
+          "label": "Host port",
+          "default": "4567"
+        }
+      ],
+      "note": "Fill in the <b>database password</b> before you deploy, since the stack won't start without it. Then open <code>http://&lt;your-host&gt;:4567</code> (or whichever port you picked) straight away, as whoever finishes the installer first makes the admin account. The database is already sorted, so it only asks for the address and an admin login. Keep the address it fills in as the one you'll always open it on, since NodeBB builds its links from it. If you ever need to change it, it's the <code>url</code> in <code>config.json</code> in the <code>nodebb-config</code> volume. Installing takes two or three minutes while it builds, then the forum appears, and updating to a new version takes a minute or two as well. Anyone who can reach it can read the forum. Sign-ups are open (change that under Admin --&gt; Settings --&gt; Users), and a new member's first posts wait in the post queue until you approve them. Nothing gets emailed until you set up SMTP under Admin --&gt; Settings --&gt; Email, so new members get told to confirm an address and the email never comes, but they can post and chat without it. Browser push notifications need HTTPS. Federation with Mastodon and friends (Admin --&gt; Federation) is on by default, but needs a public HTTPS address to do anything. Plugins you install from the admin panel live in <code>nodebb-modules</code>, uploads in <code>nodebb-uploads</code>, and posts and users in <code>db-data</code>. Docs: <a href=\"https://docs.nodebb.org\" target=\"_blank\">docs.nodebb.org</a>",
+      "repository": {
+        "url": "https://github.com/NotAFlightRisk/portainer-templates-extras",
+        "stackfile": "apps/nodebb/compose.yml"
+      },
+      "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
+    },
+    {
+      "id": 532,
       "type": 1,
       "title": "NodeJS",
       "description": "JavaScript-based platform for server-side and networking applications",
@@ -20503,7 +20560,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 531,
+      "id": 533,
       "type": 3,
       "title": "Nogon",
       "name": "nogon",
@@ -20540,7 +20597,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 532,
+      "id": 534,
       "type": 1,
       "title": "Nomacs",
       "name": "Nomacs",
@@ -20650,10 +20707,10 @@
       "privileged": true,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/azinchen/nordvpn\" target=\"_blank\">https://github.com/azinchen/nordvpn</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/azinchen/nordvpn\" target=\"_blank\">https://hub.docker.com/r/azinchen/nordvpn</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 533
+      "id": 535
     },
     {
-      "id": 534,
+      "id": 536,
       "type": 3,
       "title": "NoteDiscovery",
       "name": "notediscovery",
@@ -20726,7 +20783,7 @@
           "container": "/etc/ntfy"
         }
       ],
-      "id": 535
+      "id": 537
     },
     {
       "type": 3,
@@ -20761,7 +20818,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 536
+      "id": 538
     },
     {
       "categories": [
@@ -20818,7 +20875,7 @@
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://networkupstools.org\" target=\"_blank\">https://networkupstools.org</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/instantlinux/nut-upsd\" target=\"_blank\">https://hub.docker.com/r/instantlinux/nut-upsd</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 537
+      "id": 539
     },
     {
       "categories": [
@@ -20835,7 +20892,7 @@
       "title": "Nutify",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 538
+      "id": 540
     },
     {
       "categories": [
@@ -20858,10 +20915,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 539
+      "id": 541
     },
     {
-      "id": 540,
+      "id": 542,
       "type": 1,
       "title": "Nzbget",
       "name": "Nzbget",
@@ -20922,7 +20979,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 541,
+      "id": 543,
       "type": 1,
       "title": "Nzbhydra2",
       "name": "Nzbhydra2",
@@ -20971,7 +21028,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 542,
+      "id": 544,
       "type": 1,
       "title": "Obsidian",
       "name": "Obsidian",
@@ -21057,7 +21114,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://octoprint.org/\" target=\"_blank\">https://octoprint.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/octoprint/octoprint\" target=\"_blank\">https://hub.docker.com/r/octoprint/octoprint</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 543
+      "id": 545
     },
     {
       "type": 1,
@@ -21095,7 +21152,7 @@
         }
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 544
+      "id": 546
     },
     {
       "type": 3,
@@ -21125,7 +21182,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 545
+      "id": 547
     },
     {
       "type": 3,
@@ -21142,7 +21199,7 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ollama.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 546
+      "id": 548
     },
     {
       "categories": [
@@ -21187,10 +21244,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.tp-link.com/us/business-networking/omada-sdn-controller/\" target=\"_blank\">https://www.tp-link.com/us/business-networking/omada-sdn-controller/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/mbentley/omada-controller\" target=\"_blank\">https://hub.docker.com/r/mbentley/omada-controller</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 547
+      "id": 549
     },
     {
-      "id": 548,
+      "id": 550,
       "type": 1,
       "title": "Ombi (container)",
       "name": "Ombi",
@@ -21257,10 +21314,10 @@
       "title": "Ombi (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 549
+      "id": 551
     },
     {
-      "id": 550,
+      "id": 552,
       "type": 1,
       "title": "OmniTools",
       "name": "omnitools",
@@ -21281,7 +21338,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 551,
+      "id": 553,
       "type": 1,
       "title": "OneDev",
       "name": "onedev",
@@ -21307,7 +21364,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 552,
+      "id": 554,
       "type": 1,
       "title": "Onlyoffice",
       "name": "Onlyoffice",
@@ -21353,7 +21410,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 553,
+      "id": 555,
       "type": 3,
       "categories": [
         "edge"
@@ -21433,10 +21490,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 554
+      "id": 556
     },
     {
-      "id": 555,
+      "id": 557,
       "type": 3,
       "title": "Open Notebook",
       "name": "open-notebook",
@@ -21510,10 +21567,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 556
+      "id": 558
     },
     {
-      "id": 557,
+      "id": 559,
       "type": 3,
       "title": "OpenAMT",
       "description": "OpenAMT Cloud Toolkit",
@@ -21577,7 +21634,7 @@
       "title": "OpenBudgeteer",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 558
+      "id": 560
     },
     {
       "type": 3,
@@ -21618,10 +21675,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 559
+      "id": 561
     },
     {
-      "id": 560,
+      "id": 562,
       "type": 2,
       "title": "OpenFaaS",
       "name": "func",
@@ -21639,7 +21696,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 561,
+      "id": 563,
       "type": 1,
       "title": "Opengist",
       "name": "opengist",
@@ -21665,7 +21722,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 562,
+      "id": 564,
       "type": 3,
       "title": "OpenList",
       "name": "openlist",
@@ -21751,10 +21808,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 563
+      "id": 565
     },
     {
-      "id": 564,
+      "id": 566,
       "type": 1,
       "title": "Openshot",
       "name": "Openshot",
@@ -21800,7 +21857,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 565,
+      "id": 567,
       "type": 1,
       "title": "Openssh-server",
       "name": "Openssh-server",
@@ -21962,7 +22019,7 @@
       ],
       "note": "Open <code>http://&lt;your-host&gt;:8080</code> right after deploying: the first visitor creates the owner account (paste the setup token there if you set one), and sign-up is closed after that. Everything OpenTodo stores is in the <code>/data</code> volume, so back that volume up. On plain http, tasks, sync and sharing work; installing the app, offline use, push notifications and passkeys need https: put a reverse proxy with a certificate in front and set the public https address. Updates: re-pull the <code>stable</code> image (Recreate with <b>Re-pull image</b>). Docs: <a href=\"https://open-todo.app/docs/self-hosting/portainer/\" target=\"_blank\">open-todo.app/docs/self-hosting/portainer</a>",
       "maintainer": "https://github.com/OpenTodoApp/OpenTodo/",
-      "id": 566
+      "id": 568
     },
     {
       "categories": [
@@ -22006,7 +22063,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 567
+      "id": 569
     },
     {
       "description": "OpenVPN Access Server is a full featured secure network tunneling VPN software solution that integrates OpenVPN server capabilities, enterprise management capabilities, simplified OpenVPN Connect UI, and OpenVPN Client software packages that accommodate Windows, MAC, Linux, Android, and iOS environments.",
@@ -22055,10 +22112,10 @@
       "categories": [
         "Other"
       ],
-      "id": 568
+      "id": 570
     },
     {
-      "id": 569,
+      "id": 571,
       "type": 1,
       "title": "Opera",
       "name": "Opera",
@@ -22125,7 +22182,7 @@
       "title": "OpnForm",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 570
+      "id": 572
     },
     {
       "type": 3,
@@ -22154,10 +22211,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 571
+      "id": 573
     },
     {
-      "id": 572,
+      "id": 574,
       "type": 1,
       "title": "Orcaslicer",
       "name": "Orcaslicer",
@@ -22237,7 +22294,7 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 573
+      "id": 575
     },
     {
       "categories": [
@@ -22255,7 +22312,7 @@
       "title": "Organizr (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 574
+      "id": 576
     },
     {
       "categories": [
@@ -22293,7 +22350,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://organizr.app/\" target=\"_blank\">https://organizr.app/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/organizr/organizr\" target=\"_blank\">https://hub.docker.com/r/organizr/organizr</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 575
+      "id": 577
     },
     {
       "categories": [
@@ -22311,7 +22368,7 @@
       "title": "Ory Kratos (Oathkeeper)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 576
+      "id": 578
     },
     {
       "categories": [
@@ -22329,10 +22386,10 @@
       "title": "Ory Kratos (Standalone)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 577
+      "id": 579
     },
     {
-      "id": 578,
+      "id": 580,
       "type": 1,
       "title": "Oscam",
       "name": "Oscam",
@@ -22433,7 +22490,7 @@
       "restart_policy": "unless-stopped",
       "title": "Outline",
       "type": 3,
-      "id": 579
+      "id": 581
     },
     {
       "type": 1,
@@ -22500,7 +22557,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 580
+      "id": 582
     },
     {
       "categories": [
@@ -22517,7 +22574,7 @@
       "title": "Overseerr (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 581
+      "id": 583
     },
     {
       "type": 3,
@@ -22534,7 +22591,7 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/owncast.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 582
+      "id": 584
     },
     {
       "categories": [
@@ -22591,7 +22648,7 @@
       "title": "Owncloud",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 583
+      "id": 585
     },
     {
       "categories": [
@@ -22626,7 +22683,7 @@
       "restart_policy": "unless-stopped",
       "title": "PairDrop",
       "type": 1,
-      "id": 584
+      "id": 586
     },
     {
       "categories": [
@@ -22697,10 +22754,10 @@
       "type": 3,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/paperless-ngx/paperless-ngx\" target=\"_blank\">https://github.com/paperless-ngx/paperless-ngx</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/paperless-ngx/paperless-ngx\" target=\"_blank\">https://github.com/paperless-ngx/paperless-ngx</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 585
+      "id": 587
     },
     {
-      "id": 586,
+      "id": 588,
       "type": 1,
       "title": "Paperless-AI",
       "name": "paperless-ai",
@@ -22725,7 +22782,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 587,
+      "id": 589,
       "type": 3,
       "title": "Papra",
       "name": "papra",
@@ -22810,10 +22867,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 588
+      "id": 590
     },
     {
-      "id": 589,
+      "id": 591,
       "type": 3,
       "title": "Part-DB",
       "name": "part-db",
@@ -22964,7 +23021,7 @@
       "type": 3,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/passbolt.md\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted/blob/master/docs/passbolt.md</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/passbolt.md\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted/blob/master/docs/passbolt.md</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/passbolt.md\" target=\"_blank\">passbolt.md</a></h3><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 590
+      "id": 592
     },
     {
       "categories": [
@@ -22983,7 +23040,7 @@
       "title": "Passky Client",
       "type": 1,
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 591
+      "id": 593
     },
     {
       "categories": [
@@ -23020,10 +23077,10 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 592
+      "id": 594
     },
     {
-      "id": 593,
+      "id": 595,
       "type": 3,
       "title": "Password Pusher",
       "name": "password-pusher",
@@ -23060,7 +23117,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 594,
+      "id": 596,
       "type": 1,
       "title": "Pcsx2",
       "name": "Pcsx2",
@@ -23106,7 +23163,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 595,
+      "id": 597,
       "type": 1,
       "title": "Pelorus",
       "name": "Pelorus",
@@ -23211,7 +23268,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 596
+      "id": 598
     },
     {
       "type": 3,
@@ -23279,7 +23336,7 @@
         "url": "https://github.com/shmolf/portainer-templates"
       },
       "maintainer": "https://github.com/shmolf/portainer-templates/",
-      "id": 597
+      "id": 599
     },
     {
       "type": 3,
@@ -23317,7 +23374,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 598
+      "id": 600
     },
     {
       "type": 3,
@@ -23355,7 +23412,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 599
+      "id": 601
     },
     {
       "categories": [
@@ -23392,7 +23449,7 @@
       "title": "Petio",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 600
+      "id": 602
     },
     {
       "categories": [
@@ -23445,7 +23502,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.pgadmin.org/\" target=\"_blank\">https://www.pgadmin.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://www.pgadmin.org/docs/pgadmin4/latest/container_deployment.html\" target=\"_blank\">https://www.pgadmin.org/docs/pgadmin4/latest/container_deployment.html</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_pgadmin.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_pgadmin.sh | bash</h3><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 601
+      "id": 603
     },
     {
       "type": 3,
@@ -23468,7 +23525,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 602
+      "id": 604
     },
     {
       "categories": [
@@ -23486,7 +23543,7 @@
       "title": "Photoprism",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 603
+      "id": 605
     },
     {
       "categories": [
@@ -23530,10 +23587,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 604
+      "id": 606
     },
     {
-      "id": 605,
+      "id": 607,
       "type": 1,
       "title": "Phpmyadmin",
       "name": "Phpmyadmin",
@@ -23621,7 +23678,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 606
+      "id": 608
     },
     {
       "categories": [
@@ -23655,7 +23712,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 607
+      "id": 609
     },
     {
       "categories": [
@@ -23728,7 +23785,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 608
+      "id": 610
     },
     {
       "categories": [
@@ -23764,10 +23821,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 609
+      "id": 611
     },
     {
-      "id": 610,
+      "id": 612,
       "type": 3,
       "title": "PicoShare",
       "name": "picoshare",
@@ -23798,7 +23855,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 611,
+      "id": 613,
       "type": 1,
       "title": "Pidgin",
       "name": "Pidgin",
@@ -23859,7 +23916,7 @@
       "title": "Pinchflat",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 612
+      "id": 614
     },
     {
       "categories": [
@@ -23876,10 +23933,10 @@
       "title": "Pingvin",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 613
+      "id": 615
     },
     {
-      "id": 614,
+      "id": 616,
       "type": 1,
       "title": "Piper",
       "name": "Piper",
@@ -23966,7 +24023,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 615,
+      "id": 617,
       "type": 1,
       "title": "Piwigo",
       "name": "Piwigo",
@@ -24049,7 +24106,7 @@
       "privileged": true,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"http://www.penguintutor.com/projects/pixel-server\" target=\"_blank\">http://www.penguintutor.com/projects/pixel-server</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/Macleykun/pixel-server\" target=\"_blank\">https://github.com/Macleykun/pixel-server</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/pixel-server_setup.md\" target=\"_blank\">pixel-server_setup.md</a></h3><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_pixel-server.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_pixel-server.sh | bash</h3><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 616
+      "id": 618
     },
     {
       "categories": [
@@ -24067,10 +24124,10 @@
       "title": "Plane",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 617
+      "id": 619
     },
     {
-      "id": 618,
+      "id": 620,
       "type": 1,
       "title": "Planka (container)",
       "name": "Planka",
@@ -24217,10 +24274,10 @@
       },
       "title": "Planka (stack)",
       "type": 3,
-      "id": 619
+      "id": 621
     },
     {
-      "id": 620,
+      "id": 622,
       "type": 1,
       "title": "PlantUML Server",
       "name": "plantuml-server",
@@ -24267,7 +24324,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 621
+      "id": 623
     },
     {
       "type": 1,
@@ -24289,10 +24346,10 @@
         "8447/tcp"
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 622
+      "id": 624
     },
     {
-      "id": 623,
+      "id": 625,
       "type": 1,
       "title": "Plex",
       "name": "Plex",
@@ -24430,7 +24487,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 624
+      "id": 626
     },
     {
       "categories": [
@@ -24474,7 +24531,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 625
+      "id": 627
     },
     {
       "type": 3,
@@ -24491,10 +24548,10 @@
         "stackfile": "stacks/plextraktsync/docker-compose.yml"
       },
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 626
+      "id": 628
     },
     {
-      "id": 627,
+      "id": 629,
       "type": 1,
       "title": "Plone",
       "description": "A free and open-source CMS built on top of Zope",
@@ -24530,7 +24587,7 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pocketbase.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 628
+      "id": 630
     },
     {
       "categories": [
@@ -24591,10 +24648,10 @@
           "bind": "/portainer/Files/AppData/PodFetch/db"
         }
       ],
-      "id": 629
+      "id": 631
     },
     {
-      "id": 630,
+      "id": 632,
       "type": 2,
       "title": "Portainer Agent",
       "description": "Manage all the resources in your Swarm cluster",
@@ -24624,10 +24681,10 @@
       "title": "Poste.io",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 631
+      "id": 633
     },
     {
-      "id": 632,
+      "id": 634,
       "type": 1,
       "title": "PostgreSQL",
       "description": "The most advanced open-source database",
@@ -24672,10 +24729,10 @@
       "title": "Postiz",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 633
+      "id": 635
     },
     {
-      "id": 634,
+      "id": 636,
       "type": 1,
       "title": "Ppsspp",
       "name": "Ppsspp",
@@ -24748,7 +24805,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 635
+      "id": 637
     },
     {
       "type": 3,
@@ -24798,7 +24855,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 636
+      "id": 638
     },
     {
       "categories": [
@@ -24815,7 +24872,7 @@
       "title": "PriceGhost",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 637
+      "id": 639
     },
     {
       "categories": [
@@ -24857,7 +24914,7 @@
       "title": "Pritunl",
       "type": 3,
       "maintainer": "https://github.com/SelfhostedPro/selfhosted_templates/",
-      "id": 638
+      "id": 640
     },
     {
       "categories": [
@@ -24902,10 +24959,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://privatebin.info/\" target=\"_blank\">https://privatebin.info/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/privatebin/nginx-fpm-alpine\" target=\"_blank\">https://hub.docker.com/r/privatebin/nginx-fpm-alpine</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 639
+      "id": 641
     },
     {
-      "id": 640,
+      "id": 642,
       "type": 3,
       "title": "Pro Mosquitto with Management Center",
       "description": "Commercial-grade Mosquitto MQTT broker with Management Center",
@@ -24941,7 +24998,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 641,
+      "id": 643,
       "type": 1,
       "title": "Projectsend",
       "name": "Projectsend",
@@ -25015,10 +25072,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 642
+      "id": 644
     },
     {
-      "id": 643,
+      "id": 645,
       "type": 1,
       "title": "Prowlarr",
       "name": "Prowlarr",
@@ -25076,10 +25133,10 @@
       "title": "ProxiTok",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 644
+      "id": 646
     },
     {
-      "id": 645,
+      "id": 647,
       "type": 3,
       "title": "PsiTransfer",
       "name": "psitransfer",
@@ -25137,7 +25194,7 @@
       },
       "title": "Pumperly",
       "type": 3,
-      "id": 646
+      "id": 648
     },
     {
       "type": 1,
@@ -25253,7 +25310,7 @@
       ],
       "labels": [],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 647
+      "id": 649
     },
     {
       "categories": [
@@ -25269,10 +25326,10 @@
       "title": "pve-exporter",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 648
+      "id": 650
     },
     {
-      "id": 649,
+      "id": 651,
       "type": 1,
       "title": "Pwndrop",
       "name": "Pwndrop",
@@ -25324,7 +25381,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 650,
+      "id": 652,
       "type": 1,
       "title": "Pycharm",
       "name": "Pycharm",
@@ -25407,10 +25464,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 651
+      "id": 653
     },
     {
-      "id": 652,
+      "id": 654,
       "type": 1,
       "title": "Pydio-cells",
       "name": "Pydio-cells",
@@ -25467,7 +25524,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 653,
+      "id": 655,
       "type": 1,
       "title": "Pyload-ng",
       "name": "Pyload-ng",
@@ -25517,7 +25574,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 654,
+      "id": 656,
       "type": 1,
       "title": "Qbittorrent",
       "name": "Qbittorrent",
@@ -25580,7 +25637,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 655,
+      "id": 657,
       "type": 1,
       "title": "Qdirstat",
       "name": "Qdirstat",
@@ -25644,10 +25701,10 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/qdrant.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 656
+      "id": 658
     },
     {
-      "id": 657,
+      "id": 659,
       "type": 1,
       "title": "Qemu-static",
       "name": "Qemu-static",
@@ -25746,7 +25803,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 658
+      "id": 660
     },
     {
       "categories": [
@@ -25782,7 +25839,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 659
+      "id": 661
     },
     {
       "description": "Quassel IRC is a modern, cross-platform, distributed IRC client, meaning that one (or multiple) client(s) can attach to and detach from a central core -- much like the popular combination of screen and a text-based IRC client such as WeeChat, but graphical. Blowfish support and optional web-ui included.",
@@ -25823,10 +25880,10 @@
       "categories": [
         "Messenger"
       ],
-      "id": 660
+      "id": 662
     },
     {
-      "id": 661,
+      "id": 663,
       "type": 1,
       "title": "RabbitMQ (container)",
       "description": "Highly reliable enterprise messaging system",
@@ -25862,7 +25919,7 @@
       },
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/rabbitmq.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 662
+      "id": 664
     },
     {
       "categories": [
@@ -25879,10 +25936,10 @@
       "title": "Rackula",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 663
+      "id": 665
     },
     {
-      "id": 664,
+      "id": 666,
       "type": 1,
       "title": "Radarr",
       "name": "Radarr",
@@ -25935,7 +25992,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 665,
+      "id": 667,
       "type": 1,
       "title": "Raneto",
       "name": "Raneto",
@@ -26007,10 +26064,10 @@
       "type": 3,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/rpi_docker_monitor.md\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted/blob/master/docs/rpi_docker_monitor.md</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/rpi_docker_monitor.md\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted/blob/master/docs/rpi_docker_monitor.md</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/rpi_docker_monitor.md\" target=\"_blank\">rpi_docker_monitor.md</a></h3><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/rpi_docker_monitor.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/rpi_docker_monitor.sh | bash</h3><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=IoD3vFuep64&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=8 target=\"_blank\">Novaspirit Tech - Raspberry Pi Docker Monitoring</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 666
+      "id": 668
     },
     {
-      "id": 667,
+      "id": 669,
       "type": 1,
       "title": "Rawtherapee",
       "name": "Rawtherapee",
@@ -26080,7 +26137,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 668
+      "id": 670
     },
     {
       "categories": [
@@ -26107,7 +26164,7 @@
           "readonly": true
         }
       ],
-      "id": 669
+      "id": 671
     },
     {
       "categories": [
@@ -26131,7 +26188,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 670
+      "id": 672
     },
     {
       "type": 1,
@@ -26208,7 +26265,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 671
+      "id": 673
     },
     {
       "categories": [
@@ -26225,10 +26282,10 @@
       "title": "Readarr (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 672
+      "id": 674
     },
     {
-      "id": 673,
+      "id": 675,
       "type": 1,
       "title": "Readeck",
       "name": "readeck",
@@ -26253,7 +26310,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 674,
+      "id": 676,
       "type": 1,
       "title": "Redis (container)",
       "description": "Open-source in-memory data structure store",
@@ -26295,7 +26352,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 675
+      "id": 677
     },
     {
       "type": 3,
@@ -26319,10 +26376,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 676
+      "id": 678
     },
     {
-      "id": 677,
+      "id": 679,
       "type": 2,
       "title": "Redis Cluster (swarm)",
       "description": "Open-source in-memory data structure store - Cluster mode",
@@ -26365,10 +26422,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 678
+      "id": 680
     },
     {
-      "id": 679,
+      "id": 681,
       "type": 1,
       "title": "Redmine",
       "description": "Open-source project management tool",
@@ -26403,10 +26460,10 @@
         "stackfile": "redpanda/compose.yaml"
       },
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 680
+      "id": 682
     },
     {
-      "id": 681,
+      "id": 683,
       "type": 1,
       "title": "Registry",
       "description": "Docker image registry",
@@ -26427,7 +26484,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 682,
+      "id": 684,
       "type": 1,
       "title": "Registry (cache)",
       "description": "Docker image registry configured as a DockerHub pull through cache",
@@ -26455,7 +26512,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 683,
+      "id": 685,
       "type": 1,
       "title": "Remmina",
       "name": "Remmina",
@@ -26514,7 +26571,7 @@
       "title": "Remotely",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 684
+      "id": 686
     },
     {
       "type": 3,
@@ -26568,10 +26625,10 @@
         }
       ],
       "maintainer": "https://github.com/SauerExe/ReplayHaven/",
-      "id": 685
+      "id": 687
     },
     {
-      "id": 686,
+      "id": 688,
       "type": 1,
       "title": "Resilio-sync",
       "name": "Resilio-sync",
@@ -26625,7 +26682,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 687,
+      "id": 689,
       "type": 1,
       "title": "Retroarch",
       "name": "Retroarch",
@@ -26696,7 +26753,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 688
+      "id": 690
     },
     {
       "type": 3,
@@ -26727,7 +26784,7 @@
       ],
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/rocket-chat.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 689
+      "id": 691
     },
     {
       "categories": [
@@ -26744,7 +26801,7 @@
       "title": "RomM",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 690
+      "id": 692
     },
     {
       "type": 3,
@@ -26784,10 +26841,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 691
+      "id": 693
     },
     {
-      "id": 692,
+      "id": 694,
       "type": 1,
       "title": "Rpcs3",
       "name": "Rpcs3",
@@ -26847,10 +26904,10 @@
       "title": "Rport",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 693
+      "id": 695
     },
     {
-      "id": 694,
+      "id": 696,
       "type": 1,
       "title": "Rsnapshot",
       "name": "Rsnapshot",
@@ -26903,7 +26960,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 695,
+      "id": 697,
       "type": 1,
       "title": "RSS-Bridge",
       "name": "rss-bridge",
@@ -26930,7 +26987,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 696,
+      "id": 698,
       "type": 1,
       "title": "RSSHub",
       "name": "rsshub",
@@ -26971,10 +27028,10 @@
       "title": "Rust Desk (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 697
+      "id": 699
     },
     {
-      "id": 698,
+      "id": 700,
       "type": 1,
       "title": "Rustdesk (container)",
       "name": "Rustdesk",
@@ -27020,7 +27077,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 699,
+      "id": 701,
       "type": 3,
       "title": "RustFS",
       "name": "rustfs",
@@ -27128,10 +27185,10 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 700
+      "id": 702
     },
     {
-      "id": 701,
+      "id": 703,
       "type": 3,
       "title": "Ryot",
       "name": "ryot",
@@ -27180,7 +27237,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 702,
+      "id": 704,
       "type": 1,
       "title": "Sabnzbd",
       "name": "Sabnzbd",
@@ -27298,7 +27355,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 703
+      "id": 705
     },
     {
       "categories": [
@@ -27364,10 +27421,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.samba.org/\" target=\"_blank\">https://www.samba.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/dperson/samba\" target=\"_blank\">https://github.com/dperson/samba</a><br><br><br><b>Youtube Videos:</b><br><ul><li><a href=https://www.youtube.com/watch?v=2zZ3_1GRWrM&list=PL846hFPMqg3jwkxcScD1xw2bKXrJVvarc&index=11 target=\"_blank\">Novaspirit Tech - Setting up Raspberry Pi Samba Server For File Sharing on Docker</a></li><li><a href=https://www.youtube.com/watch?v=9ln6UFH4z8o target=\"_blank\">Novaspirit Tech - Building NAS with Container</a></li></ul><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 704
+      "id": 706
     },
     {
-      "id": 705,
+      "id": 707,
       "type": 1,
       "title": "Scality S3",
       "description": "Standalone AWS S3 protocol server",
@@ -27444,10 +27501,10 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 706
+      "id": 708
     },
     {
-      "id": 707,
+      "id": 709,
       "type": 1,
       "title": "Scummvm",
       "name": "Scummvm",
@@ -27493,7 +27550,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 708,
+      "id": 710,
       "type": 1,
       "title": "Sealskin",
       "name": "Sealskin",
@@ -27590,7 +27647,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://docs.searxng.org/\" target=\"_blank\">https://docs.searxng.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://docs.searxng.org/admin/installation-docker.html\" target=\"_blank\">https://docs.searxng.org/admin/installation-docker.html</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/searxng.md\" target=\"_blank\">searxng.md</a></h3><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 709
+      "id": 711
     },
     {
       "type": 3,
@@ -27620,7 +27677,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 710
+      "id": 712
     },
     {
       "type": 3,
@@ -27637,10 +27694,10 @@
       },
       "note": "To add an app on this host, use the host's LAN IP or host.docker.internal. Open <code>http://&lt;your-host&gt;:8082</code> and set a password within 5 minutes of the container starting. Requires a free account at <a href=\"https://seawise.io\" target=\"_blank\">seawise.io</a>.",
       "maintainer": "https://github.com/seawise-io/seawise-client/",
-      "id": 711
+      "id": 713
     },
     {
-      "id": 712,
+      "id": 714,
       "type": 1,
       "title": "Seerr",
       "name": "seerr",
@@ -27672,7 +27729,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 713,
+      "id": 715,
       "type": 1,
       "title": "Sematext Docker Agent (container)",
       "description": "Collect logs, metrics and docker events",
@@ -27704,7 +27761,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 714,
+      "id": 716,
       "title": "Sematext Docker Agent (swarm)",
       "type": 2,
       "categories": [
@@ -27749,7 +27806,7 @@
       "title": "Servas",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 715
+      "id": 717
     },
     {
       "type": 3,
@@ -27777,7 +27834,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 716
+      "id": 718
     },
     {
       "categories": [
@@ -27794,7 +27851,7 @@
       "title": "Shaarli",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 717
+      "id": 719
     },
     {
       "categories": [
@@ -27811,10 +27868,10 @@
       "title": "Shadowbroker",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 718
+      "id": 720
     },
     {
-      "id": 719,
+      "id": 721,
       "type": 1,
       "title": "Shadps4",
       "name": "Shadps4",
@@ -27883,7 +27940,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/go-shiori/shiori\" target=\"_blank\">https://github.com/go-shiori/shiori</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/nicholaswilde/docker-shiori\" target=\"_blank\">https://github.com/nicholaswilde/docker-shiori</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 720
+      "id": 722
     },
     {
       "categories": [
@@ -27900,7 +27957,7 @@
       "title": "Shiori (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 721
+      "id": 723
     },
     {
       "type": 3,
@@ -27940,10 +27997,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 722
+      "id": 724
     },
     {
-      "id": 723,
+      "id": 725,
       "type": 1,
       "title": "Shotcut",
       "name": "Shotcut",
@@ -28031,10 +28088,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 724
+      "id": 726
     },
     {
-      "id": 725,
+      "id": 727,
       "type": 1,
       "title": "Sickgear",
       "name": "Sickgear",
@@ -28156,10 +28213,10 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 726
+      "id": 728
     },
     {
-      "id": 727,
+      "id": 729,
       "type": 1,
       "title": "Signal",
       "name": "Signal",
@@ -28219,10 +28276,10 @@
       "title": "Signal Proxy",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 728
+      "id": 730
     },
     {
-      "id": 729,
+      "id": 731,
       "type": 3,
       "title": "SillyTavern",
       "name": "sillytavern",
@@ -28258,7 +28315,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 730,
+      "id": 732,
       "type": 1,
       "title": "SilverBullet",
       "name": "silverbullet",
@@ -28298,10 +28355,10 @@
       "title": "Silverstripe",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 731
+      "id": 733
     },
     {
-      "id": 732,
+      "id": 734,
       "type": 3,
       "title": "SiYuan",
       "name": "siyuan",
@@ -28340,7 +28397,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 733,
+      "id": 735,
       "type": 1,
       "title": "Smokeping",
       "name": "Smokeping",
@@ -28407,7 +28464,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 734,
+      "id": 736,
       "type": 3,
       "title": "SnapOtter",
       "name": "snapotter",
@@ -28440,7 +28497,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 735,
+      "id": 737,
       "type": 1,
       "title": "SnappyMail",
       "name": "snappymail",
@@ -28487,7 +28544,7 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 736
+      "id": 738
     },
     {
       "categories": [
@@ -28504,10 +28561,10 @@
       "title": "Snibox (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 737
+      "id": 739
     },
     {
-      "id": 738,
+      "id": 740,
       "type": 3,
       "title": "Snipe-IT",
       "name": "snipe-it",
@@ -28568,7 +28625,7 @@
       "title": "Snippet Box (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 739
+      "id": 741
     },
     {
       "categories": [
@@ -28594,10 +28651,10 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 740
+      "id": 742
     },
     {
-      "id": 741,
+      "id": 743,
       "type": 1,
       "title": "Socket-proxy",
       "name": "Socket-proxy",
@@ -28642,7 +28699,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 742,
+      "id": 744,
       "type": 3,
       "title": "Softing SDEX Suite",
       "description": "Connect PLCs and CNCs from multiple manufacturers and provide their industrial data to IT applications via OPC UA and MQTT.",
@@ -28700,7 +28757,7 @@
           "container": "/data"
         }
       ],
-      "id": 743
+      "id": 745
     },
     {
       "categories": [
@@ -28717,10 +28774,10 @@
       "title": "SolidTime",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 744
+      "id": 746
     },
     {
-      "id": 745,
+      "id": 747,
       "type": 1,
       "title": "Solr",
       "description": "Open-source enterprise search platform",
@@ -28741,7 +28798,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 746,
+      "id": 748,
       "type": 1,
       "title": "Sonarr",
       "name": "Sonarr",
@@ -28794,7 +28851,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 747,
+      "id": 749,
       "type": 3,
       "title": "SORBA SDE",
       "description": "The SORBA Smart Data Engine (SDE) is an industrial data collection/gateway device capable of Advanced Edge Analytics & Machine Learning Edge Processing. SORBA-SDE is equipped with multiple communication driver/protocol applicable to the industrial market. The SORBA-SDE is a sensor/hardware agnostic device that serves as your point & click gateway capable of talking to multiple devices in real-time. The SDE provides easy access to equipment for troubleshooting and remote programming support for PLCs & HMIs utilizing a hassle-free easy, set-up approach to your assets.",
@@ -28810,7 +28867,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 748,
+      "id": 750,
       "type": 3,
       "title": "SparkyFitness",
       "name": "sparkyfitness",
@@ -28875,10 +28932,10 @@
       "title": "Speedtest Tracker (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 749
+      "id": 751
     },
     {
-      "id": 750,
+      "id": 752,
       "type": 1,
       "title": "Speedtest-tracker (container)",
       "name": "Speedtest-tracker",
@@ -28995,7 +29052,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 751,
+      "id": 753,
       "type": 3,
       "title": "Spliit",
       "name": "spliit",
@@ -29026,7 +29083,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 752,
+      "id": 754,
       "type": 1,
       "title": "Spoolman",
       "name": "spoolman",
@@ -29050,7 +29107,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 753,
+      "id": 755,
       "type": 1,
       "title": "Spotube",
       "name": "Spotube",
@@ -29096,7 +29153,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 754,
+      "id": 756,
       "type": 1,
       "title": "SQL Server (container)",
       "description": "Microsoft SQL Server Developer for Windows containers",
@@ -29161,10 +29218,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 755
+      "id": 757
     },
     {
-      "id": 756,
+      "id": 758,
       "type": 1,
       "title": "SQL Server Express",
       "description": "Microsoft SQL Server Express for Windows containers",
@@ -29197,7 +29254,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 757,
+      "id": 759,
       "type": 1,
       "title": "Sqlitebrowser",
       "name": "Sqlitebrowser",
@@ -29260,7 +29317,7 @@
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://sshwifty.herokuapp.com/\" target=\"_blank\">https://sshwifty.herokuapp.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/nirui/sshwifty#docker-image\" target=\"_blank\">https://github.com/nirui/sshwifty#docker-image</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 758
+      "id": 760
     },
     {
       "categories": [
@@ -29300,10 +29357,10 @@
           "container": "/var/lib/stalwart"
         }
       ],
-      "id": 759
+      "id": 761
     },
     {
-      "id": 760,
+      "id": 762,
       "type": 3,
       "title": "Stars Organizer",
       "name": "github-stars-organizer",
@@ -29366,10 +29423,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 761
+      "id": 763
     },
     {
-      "id": 762,
+      "id": 764,
       "type": 1,
       "title": "Steam",
       "name": "Steam",
@@ -29470,7 +29527,7 @@
         }
       ],
       "maintainer": "https://github.com/shmolf/portainer-templates/",
-      "id": 763
+      "id": 765
     },
     {
       "categories": [
@@ -29488,7 +29545,7 @@
       "title": "Stirling-PDF",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 764
+      "id": 766
     },
     {
       "categories": [
@@ -29531,7 +29588,7 @@
           "container": "/data"
         }
       ],
-      "id": 765
+      "id": 767
     },
     {
       "type": 3,
@@ -29801,7 +29858,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 766
+      "id": 768
     },
     {
       "type": 3,
@@ -30006,7 +30063,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 767
+      "id": 769
     },
     {
       "type": 3,
@@ -30216,7 +30273,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 768
+      "id": 770
     },
     {
       "type": 3,
@@ -30380,10 +30437,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 769
+      "id": 771
     },
     {
-      "id": 770,
+      "id": 772,
       "type": 1,
       "title": "Super Productivity",
       "name": "super-productivity",
@@ -30432,10 +30489,10 @@
       ],
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/apache-superset.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 771
+      "id": 773
     },
     {
-      "id": 772,
+      "id": 774,
       "type": 3,
       "title": "Sure",
       "name": "sure",
@@ -30506,10 +30563,10 @@
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://surrealdb.com/\" target=\"_blank\">https://surrealdb.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/surrealdb/surrealdb\" target=\"_blank\">https://hub.docker.com/r/surrealdb/surrealdb</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 773
+      "id": 775
     },
     {
-      "id": 774,
+      "id": 776,
       "type": 1,
       "title": "Swag",
       "name": "Swag",
@@ -30640,7 +30697,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 775,
+      "id": 777,
       "type": 2,
       "title": "Swarm monitoring",
       "description": "Monitor your cluster performances with Prometheus & Grafana",
@@ -30668,7 +30725,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 776,
+      "id": 778,
       "type": 1,
       "title": "Synclounge",
       "name": "Synclounge",
@@ -30701,7 +30758,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 777,
+      "id": 779,
       "type": 1,
       "title": "Syncthing (container)",
       "name": "Syncthing",
@@ -30774,10 +30831,10 @@
       "title": "Syncthing (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 778
+      "id": 780
     },
     {
-      "id": 779,
+      "id": 781,
       "type": 1,
       "title": "Syslog-ng",
       "name": "Syslog-ng",
@@ -30872,10 +30929,10 @@
       "network": "host",
       "privileged": true,
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 780
+      "id": 782
     },
     {
-      "id": 781,
+      "id": 783,
       "categories": [
         "AI",
         "Tools"
@@ -30946,7 +31003,7 @@
       "title": "Tabby",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 782
+      "id": 784
     },
     {
       "categories": [
@@ -30982,7 +31039,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://tailscale.com/\" target=\"_blank\">https://tailscale.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://hub.docker.com/r/tailscale/tailscale\" target=\"_blank\">https://hub.docker.com/r/tailscale/tailscale</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 783
+      "id": 785
     },
     {
       "categories": [
@@ -31000,7 +31057,7 @@
       "title": "Tailscale (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 784
+      "id": 786
     },
     {
       "categories": [
@@ -31017,10 +31074,10 @@
       "title": "Tandoor",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 785
+      "id": 787
     },
     {
-      "id": 786,
+      "id": 788,
       "type": 1,
       "title": "Tautulli",
       "name": "Tautulli",
@@ -31079,10 +31136,10 @@
       "title": "Tdarr",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 787
+      "id": 789
     },
     {
-      "id": 788,
+      "id": 790,
       "type": 3,
       "title": "Teable",
       "name": "teable",
@@ -31159,10 +31216,10 @@
           "container": "/etc/dns"
         }
       ],
-      "id": 789
+      "id": 791
     },
     {
-      "id": 790,
+      "id": 792,
       "type": 3,
       "title": "Teedy",
       "name": "teedy",
@@ -31214,7 +31271,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 791
+      "id": 793
     },
     {
       "categories": [
@@ -31255,10 +31312,10 @@
       "restart_policy": "unless-stopped",
       "title": "tela",
       "type": 3,
-      "id": 792
+      "id": 794
     },
     {
-      "id": 793,
+      "id": 795,
       "type": 1,
       "title": "Telegram",
       "name": "Telegram",
@@ -31319,7 +31376,7 @@
       "title": "Teleport",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 794
+      "id": 796
     },
     {
       "type": 3,
@@ -31343,10 +31400,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 795
+      "id": 797
     },
     {
-      "id": 796,
+      "id": 798,
       "type": 1,
       "title": "Termix",
       "name": "termix",
@@ -31397,7 +31454,7 @@
       },
       "title": "Terraria Server",
       "type": 3,
-      "id": 797
+      "id": 799
     },
     {
       "type": 1,
@@ -31439,10 +31496,10 @@
         }
       ],
       "maintainer": "https://github.com/shmolf/portainer-templates/",
-      "id": 798
+      "id": 800
     },
     {
-      "id": 799,
+      "id": 801,
       "type": 1,
       "title": "Thelounge",
       "name": "Thelounge",
@@ -31488,7 +31545,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 800,
+      "id": 802,
       "type": 1,
       "title": "Thunderbird",
       "name": "Thunderbird",
@@ -31557,10 +31614,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://tiddlywiki.com/\" target=\"_blank\">https://tiddlywiki.com/</a><br><b>Official Docker Documentation: </b><a href=\"https://gitlab.com/nicolaw/tiddlywiki\" target=\"_blank\">https://gitlab.com/nicolaw/tiddlywiki</a><br><br><h3><b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/tools/install_tiddlywiki.sh\" target=\"_blank\">Pre-installation script</a> must be RAN before you install: </b>wget -qO- https://raw.githubusercontent.com/pi-hosted/pi-hosted/master/tools/install_tiddlywiki.sh | bash</h3><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 801
+      "id": 803
     },
     {
-      "id": 802,
+      "id": 804,
       "type": 3,
       "title": "Timescale DB",
       "description": "Open-source time series database developed by Timescale Inc",
@@ -31597,7 +31654,7 @@
       "title": "TimeTagger",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 803
+      "id": 805
     },
     {
       "categories": [
@@ -31633,7 +31690,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 804
+      "id": 806
     },
     {
       "categories": [
@@ -31650,10 +31707,10 @@
       "title": "TinyMediaManager",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 805
+      "id": 807
     },
     {
-      "id": 806,
+      "id": 808,
       "type": 3,
       "title": "Tolgee",
       "name": "tolgee",
@@ -31706,10 +31763,10 @@
       "title": "Tooljet",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 807
+      "id": 809
     },
     {
-      "id": 808,
+      "id": 810,
       "type": 3,
       "title": "TOSIBOX Lock for Container",
       "description": "Lock for Container brings secure connectivity inside your industrial IoT devices",
@@ -31769,7 +31826,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 809
+      "id": 811
     },
     {
       "categories": [
@@ -31788,7 +31845,7 @@
       "restart_policy": "unless-stopped",
       "title": "Traefik (stack)",
       "type": 3,
-      "id": 810
+      "id": 812
     },
     {
       "categories": [
@@ -31805,10 +31862,10 @@
       "title": "Traggo",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 811
+      "id": 813
     },
     {
-      "id": 812,
+      "id": 814,
       "type": 3,
       "title": "transfer.sh",
       "name": "transfer-sh",
@@ -31851,7 +31908,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 813,
+      "id": 815,
       "type": 1,
       "title": "Transmission",
       "name": "Transmission",
@@ -32019,7 +32076,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 814
+      "id": 816
     },
     {
       "categories": [
@@ -32099,7 +32156,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 815
+      "id": 817
     },
     {
       "categories": [
@@ -32162,10 +32219,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 816
+      "id": 818
     },
     {
-      "id": 817,
+      "id": 819,
       "type": 1,
       "title": "TREK",
       "name": "trek",
@@ -32249,7 +32306,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 818
+      "id": 820
     },
     {
       "categories": [
@@ -32266,7 +32323,7 @@
       "title": "TRIP",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 819
+      "id": 821
     },
     {
       "categories": [
@@ -32283,7 +32340,7 @@
       "title": "Trudesk",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 820
+      "id": 822
     },
     {
       "categories": [
@@ -32300,10 +32357,10 @@
       "title": "Tubearchivist",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 821
+      "id": 823
     },
     {
-      "id": 822,
+      "id": 824,
       "type": 3,
       "title": "tududi",
       "name": "tududi",
@@ -32351,7 +32408,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 823,
+      "id": 825,
       "type": 1,
       "title": "Tvheadend",
       "name": "Tvheadend",
@@ -32438,7 +32495,7 @@
       ],
       "logo": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/twenty-crm.png",
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 824
+      "id": 826
     },
     {
       "categories": [
@@ -32476,7 +32533,7 @@
         }
       ],
       "maintainer": "https://github.com/Qballjos/portainer_templates/",
-      "id": 825
+      "id": 827
     },
     {
       "type": 3,
@@ -32545,7 +32602,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 826
+      "id": 828
     },
     {
       "type": 3,
@@ -32569,10 +32626,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 827
+      "id": 829
     },
     {
-      "id": 828,
+      "id": 830,
       "type": 1,
       "title": "Ubooquity",
       "name": "Ubooquity",
@@ -32636,7 +32693,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 829,
+      "id": 831,
       "type": 1,
       "title": "Ubuntu",
       "description": "Debian-based Linux operating system",
@@ -32672,7 +32729,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 830
+      "id": 832
     },
     {
       "categories": [
@@ -32692,10 +32749,10 @@
       "title": "Umami.is",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 831
+      "id": 833
     },
     {
-      "id": 832,
+      "id": 834,
       "type": 1,
       "title": "Ungoogled-chromium",
       "name": "Ungoogled-chromium",
@@ -32788,7 +32845,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 833
+      "id": 835
     },
     {
       "categories": [
@@ -32847,10 +32904,10 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/pducharme/UniFi-Video-Controller\" target=\"_blank\">https://github.com/pducharme/UniFi-Video-Controller</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/pducharme/UniFi-Video-Controller\" target=\"_blank\">https://github.com/pducharme/UniFi-Video-Controller</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 834
+      "id": 836
     },
     {
-      "id": 835,
+      "id": 837,
       "type": 1,
       "title": "Unifi-network-application",
       "name": "Unifi-network-application",
@@ -32982,7 +33039,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 836
+      "id": 838
     },
     {
       "categories": [
@@ -33027,7 +33084,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://docs.unmanic.app/\" target=\"_blank\">https://docs.unmanic.app/</a><br><b>Official Docker Documentation: </b><a href=\"https://docs.unmanic.app/docs/installation/docker\" target=\"_blank\">https://docs.unmanic.app/docs/installation/docker</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 837
+      "id": 839
     },
     {
       "categories": [
@@ -33044,7 +33101,7 @@
       "title": "Upsnap",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 838
+      "id": 840
     },
     {
       "categories": [
@@ -33070,7 +33127,7 @@
         }
       ],
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 839
+      "id": 841
     },
     {
       "categories": [
@@ -33088,7 +33145,7 @@
       "title": "Uptime Kuma (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 840
+      "id": 842
     },
     {
       "categories": [
@@ -33130,7 +33187,7 @@
       ],
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://www.urbackup.org/\" target=\"_blank\">https://www.urbackup.org/</a><br><b>Official Docker Documentation: </b><a href=\"https://www.github.com/uroni/urbackup-server-docker\" target=\"_blank\">https://www.github.com/uroni/urbackup-server-docker</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 841
+      "id": 843
     },
     {
       "type": 1,
@@ -33176,10 +33233,10 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 842
+      "id": 844
     },
     {
-      "id": 843,
+      "id": 845,
       "type": 3,
       "title": "USCIS Tracker",
       "name": "uscis-tracker",
@@ -33268,7 +33325,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 844
+      "id": 846
     },
     {
       "categories": [
@@ -33307,7 +33364,7 @@
       },
       "title": "Valheim Server",
       "type": 3,
-      "id": 845
+      "id": 847
     },
     {
       "type": 3,
@@ -33331,7 +33388,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 846
+      "id": 848
     },
     {
       "type": 3,
@@ -33355,7 +33412,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 847
+      "id": 849
     },
     {
       "type": 3,
@@ -33379,7 +33436,7 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 848
+      "id": 850
     },
     {
       "categories": [
@@ -33404,7 +33461,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 849
+      "id": 851
     },
     {
       "type": 3,
@@ -33440,10 +33497,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 850
+      "id": 852
     },
     {
-      "id": 851,
+      "id": 853,
       "type": 1,
       "title": "Verdaccio",
       "name": "verdaccio",
@@ -33499,10 +33556,10 @@
       "title": "Vikunja",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 852
+      "id": 854
     },
     {
-      "id": 853,
+      "id": 855,
       "type": 1,
       "title": "Vivaldi",
       "name": "Vivaldi",
@@ -33554,7 +33611,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 854,
+      "id": 856,
       "type": 1,
       "title": "Vlc",
       "name": "Vlc",
@@ -33623,10 +33680,10 @@
       "type": 1,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://hub.docker.com/r/mikolatero/vlmcsd\" target=\"_blank\">https://hub.docker.com/r/mikolatero/vlmcsd</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/mikolatero/docker-vlmcsd\" target=\"_blank\">https://github.com/mikolatero/docker-vlmcsd</a><br><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 855
+      "id": 857
     },
     {
-      "id": 856,
+      "id": 858,
       "type": 1,
       "title": "Vscode",
       "name": "Vscode",
@@ -33672,7 +33729,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 857,
+      "id": 859,
       "type": 1,
       "title": "Vscodium",
       "name": "Vscodium",
@@ -33718,7 +33775,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 858,
+      "id": 860,
       "type": 1,
       "title": "Vscodium-web",
       "name": "Vscodium-web",
@@ -33873,10 +33930,10 @@
       ],
       "labels": [],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 859
+      "id": 861
     },
     {
-      "id": 860,
+      "id": 862,
       "type": 3,
       "title": "Wakapi",
       "name": "wakapi",
@@ -33931,10 +33988,10 @@
       "title": "Wallabag",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 861
+      "id": 863
     },
     {
-      "id": 862,
+      "id": 864,
       "type": 1,
       "title": "Wallos",
       "name": "wallos",
@@ -33969,7 +34026,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 863,
+      "id": 865,
       "type": 3,
       "title": "Warracker",
       "name": "warracker",
@@ -34000,7 +34057,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 864,
+      "id": 866,
       "type": 1,
       "title": "Watcharr",
       "name": "watcharr",
@@ -34045,7 +34102,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 865
+      "id": 867
     },
     {
       "type": 1,
@@ -34070,10 +34127,10 @@
         }
       ],
       "maintainer": "https://github.com/shmolf/portainer-templates/",
-      "id": 866
+      "id": 868
     },
     {
-      "id": 867,
+      "id": 869,
       "type": 1,
       "title": "WBO",
       "name": "wbo",
@@ -34112,10 +34169,10 @@
       "title": "Web Check",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 868
+      "id": 870
     },
     {
-      "id": 869,
+      "id": 871,
       "type": 1,
       "title": "Webcord",
       "name": "Webcord",
@@ -34161,7 +34218,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 870,
+      "id": 872,
       "type": 1,
       "title": "Webgrabplus",
       "name": "Webgrabplus",
@@ -34210,7 +34267,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 871,
+      "id": 873,
       "type": 1,
       "title": "Webstation",
       "name": "Webstation",
@@ -34256,7 +34313,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 872,
+      "id": 874,
       "type": 1,
       "title": "Webtop",
       "name": "Webtop",
@@ -34316,10 +34373,10 @@
       "title": "Webtrees",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 873
+      "id": 875
     },
     {
-      "id": 874,
+      "id": 876,
       "type": 1,
       "title": "Weixin",
       "name": "Weixin",
@@ -34379,7 +34436,7 @@
       "title": "Wger",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 875
+      "id": 877
     },
     {
       "categories": [
@@ -34396,7 +34453,7 @@
       "title": "Whisparr",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 876
+      "id": 878
     },
     {
       "categories": [
@@ -34420,10 +34477,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 877
+      "id": 879
     },
     {
-      "id": 878,
+      "id": 880,
       "type": 1,
       "title": "Wikijs",
       "name": "Wikijs",
@@ -34508,7 +34565,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 879,
+      "id": 881,
       "type": 1,
       "title": "Winegui",
       "name": "Winegui",
@@ -34555,7 +34612,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 880,
+      "id": 882,
       "type": 1,
       "title": "Wireguard",
       "name": "Wireguard",
@@ -34703,10 +34760,10 @@
       "type": 3,
       "note": "<b>Template created by Pi-Hosted Series</b><br><b>Check our Github page: <a href=\"https://github.com/pi-hosted/pi-hosted\" target=\"_blank\">https://github.com/pi-hosted/pi-hosted</a></b><br><br><b>Official Webpage: </b><a href=\"https://github.com/WeeJeWel/wg-easy/\" target=\"_blank\">https://github.com/WeeJeWel/wg-easy/</a><br><b>Official Docker Documentation: </b><a href=\"https://github.com/WeeJeWel/wg-easy/#1-install-docker\" target=\"_blank\">https://github.com/WeeJeWel/wg-easy/#1-install-docker</a><br><h3><b>Pi-Hosted dedicated documentation: </b><a href=\"https://github.com/pi-hosted/pi-hosted/blob/master/docs/wireguard-install.md\" target=\"_blank\">wireguard-install.md</a></h3><br><br><br><b>Youtube Video: </b><a href=https://www.youtube.com/watch?v=yB_jAumIxOg target=\"_blank\">Novaspirit Tech - Beginners Guide to WireGuard Docker and Installing Pi-OS 64bit</a><br><br>",
       "maintainer": "https://github.com/novaspirit/pi-hosted/",
-      "id": 881
+      "id": 883
     },
     {
-      "id": 882,
+      "id": 884,
       "type": 1,
       "title": "Wireshark",
       "name": "Wireshark",
@@ -34754,7 +34811,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 883,
+      "id": 885,
       "type": 3,
       "title": "Wishlist",
       "name": "wishlist",
@@ -34833,7 +34890,7 @@
         }
       ],
       "maintainer": "https://github.com/mediadepot/templates/",
-      "id": 884
+      "id": 886
     },
     {
       "categories": [
@@ -34871,10 +34928,10 @@
       },
       "title": "Woodpecker CI",
       "type": 3,
-      "id": 885
+      "id": 887
     },
     {
-      "id": 886,
+      "id": 888,
       "type": 3,
       "title": "WordPress (stack)",
       "description": "WordPress setup with a MySQL database",
@@ -34898,7 +34955,7 @@
       "maintainer": "https://github.com/portainer/templates/"
     },
     {
-      "id": 887,
+      "id": 889,
       "type": 2,
       "title": "WordPress (swarm)",
       "description": "WordPress setup with a MySQL database",
@@ -34955,10 +35012,10 @@
         }
       ],
       "maintainer": "https://github.com/mikestraney/portainer-templates/",
-      "id": 888
+      "id": 890
     },
     {
-      "id": 889,
+      "id": 891,
       "type": 1,
       "title": "Wps-office",
       "name": "Wps-office",
@@ -35024,10 +35081,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 890
+      "id": 892
     },
     {
-      "id": 891,
+      "id": 893,
       "type": 1,
       "title": "Xbackbone",
       "name": "Xbackbone",
@@ -35073,7 +35130,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 892,
+      "id": 894,
       "type": 1,
       "title": "Xemu",
       "name": "Xemu",
@@ -35133,10 +35190,10 @@
       "title": "Xwiki",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 893
+      "id": 895
     },
     {
-      "id": 894,
+      "id": 896,
       "type": 1,
       "title": "Yaak",
       "name": "Yaak",
@@ -35207,10 +35264,10 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 895
+      "id": 897
     },
     {
-      "id": 896,
+      "id": 898,
       "type": 3,
       "title": "Yamtrack",
       "name": "yamtrack",
@@ -35248,7 +35305,7 @@
       "maintainer": "https://github.com/NotAFlightRisk/portainer-templates-extras/"
     },
     {
-      "id": 897,
+      "id": 899,
       "type": 1,
       "title": "Your_spotify (container)",
       "name": "Your_spotify",
@@ -35344,10 +35401,10 @@
       "title": "Your_spotify (stack)",
       "type": 3,
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 898
+      "id": 900
     },
     {
-      "id": 899,
+      "id": 901,
       "type": 3,
       "title": "YOURLS",
       "name": "yourls",
@@ -35436,7 +35493,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 900
+      "id": 902
     },
     {
       "type": 3,
@@ -35475,10 +35532,10 @@
       ],
       "note": "On a new installation you can deploy this as it is: Yuvomi generates the <b>session secret</b> and the <b>database encryption key</b> on its first start. Keep a copy of the key - Settings &gt; Household &gt; Backup and restore shows it, and a backup only opens with it. Then open port 3000 (or the one you chose) and create your admin account. Behind an HTTPS reverse proxy, also set SESSION_SECURE=true. All other settings are listed in <a href=\"https://github.com/ulsklyc/yuvomi/blob/main/.env.example\" target=\"_blank\">.env.example</a>.",
       "maintainer": "https://github.com/ulsklyc/yuvomi/",
-      "id": 901
+      "id": 903
     },
     {
-      "id": 902,
+      "id": 904,
       "type": 1,
       "title": "Zen",
       "name": "Zen",
@@ -35524,7 +35581,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 903,
+      "id": 905,
       "type": 3,
       "title": "Zipline",
       "name": "zipline",
@@ -35597,10 +35654,10 @@
         }
       ],
       "maintainer": "https://github.com/deployable-sh/stacks/",
-      "id": 904
+      "id": 906
     },
     {
-      "id": 905,
+      "id": 907,
       "type": 1,
       "title": "Znc",
       "name": "Znc",
@@ -35645,7 +35702,7 @@
       "maintainer": "https://github.com/technorabilia/portainer-templates/"
     },
     {
-      "id": 906,
+      "id": 908,
       "type": 1,
       "title": "Zotero",
       "name": "Zotero",
@@ -35717,7 +35774,7 @@
       },
       "title": "ZTNet",
       "type": 3,
-      "id": 907
+      "id": 909
     },
     {
       "categories": [
@@ -35754,7 +35811,7 @@
         }
       ],
       "maintainer": "https://github.com/xneo1/portainer_templates/",
-      "id": 908
+      "id": 910
     }
   ]
 }
